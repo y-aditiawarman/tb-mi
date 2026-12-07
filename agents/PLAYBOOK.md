@@ -36,5 +36,5 @@ Untuk setiap lensa cari dengan urutan: **Indonesia** (wajib, prioritas) → **As
 - Bedakan fakta (bersumber) dan analisis (So what). Jangan membuat angka tanpa sumber.
 - Ringkasan eksekutif maksimal 5 butir: hal paling berdampak lintas produk + 1–3 rekomendasi aksi untuk tim produk Bale Korpora.
 - Bahasa: Indonesia; istilah teknis boleh tetap Inggris.
-- Header brief wajib: penulis **Market Intelligence Team**, estimasi **{xx} menit baca** (hitung jumlah kata brief final ÷ 200, bulatkan ke atas), dan baris **Loncat ke** berisi tautan anchor ke setiap bagian produk persis seperti di `templates/brief.md`. Jangan ubah judul bagian produk agar anchor tetap berfungsi.
+- Header brief wajib: penulis **WTD Market Intelligence Team**, estimasi **{xx} menit baca** (hitung jumlah kata brief final ÷ 200, bulatkan ke atas), dan baris **Loncat ke** berisi tautan anchor ke setiap bagian produk persis seperti di `templates/brief.md`. Jangan ubah judul bagian produk agar anchor tetap berfungsi.
 - Sesi **Senin pagi** tambahkan bagian "Rekap Minggu Lalu" (tren utama dari 14 brief sebelumnya).

@@ -1,6 +1,6 @@
 # Brief Intelijen {Pagi|Sore} — {Hari}, {DD Bulan YYYY}
 
-**Penulis:** Market Intelligence Team · **⏱ {xx} menit baca**
+**Penulis:** WTD Market Intelligence Team · **⏱ {xx} menit baca**
 
 > Periode pantau: {waktu} s/d {waktu} WIB · Temuan: {n} · Dampak tinggi (≥4): {n}
 

@@ -5,7 +5,7 @@ Market intelligence harian untuk pengembangan **Bale Korpora by BTN**.
 - **Produk (4 departemen):** Cash Management (CM), Trade Finance (TF), Supply Chain Financing (SCF), Bank Guarantee (BG)
 - **Tim per departemen (4 lensa):** Competitive Intelligence (CI), Customer Understanding (CU), Product Intelligence (PI), Market Understanding (MU)
 - **Cakupan:** Global → Asia → Indonesia (bobot terbesar di Indonesia)
-- **Jadwal:** Pagi ±06:45 WIB dan sore ±15:45 WIB
+- **Jadwal:** Pagi 07:00 WIB dan sore 16:00 WIB
 
 ## Struktur
 

@@ -1,6 +1,10 @@
 # Brief Intelijen {Pagi|Sore} — {Hari}, {DD Bulan YYYY}
 
+**Penulis:** Market Intelligence Team · **⏱ {xx} menit baca**
+
 > Periode pantau: {waktu} s/d {waktu} WIB · Temuan: {n} · Dampak tinggi (≥4): {n}
+
+**Loncat ke:** [Ringkasan Eksekutif](#ringkasan-eksekutif) · [Cash Management](#cash-management) · [Trade Finance](#trade-finance) · [Supply Chain Financing](#supply-chain-financing) · [Bank Guarantee](#bank-guarantee) · [Pantauan Lanjutan](#pantauan-lanjutan)
 
 ## Ringkasan Eksekutif
 1. ...
@@ -15,14 +19,22 @@
 ### Product Intelligence
 ### Market Understanding
 
+[↑ kembali ke atas](#)
+
 ## Trade Finance
 (4 lensa yang sama)
+
+[↑ kembali ke atas](#)
 
 ## Supply Chain Financing
 (4 lensa yang sama)
 
+[↑ kembali ke atas](#)
+
 ## Bank Guarantee
 (4 lensa yang sama)
+
+[↑ kembali ke atas](#)
 
 ## Pantauan Lanjutan
 - Isu yang perlu dicek di sesi berikutnya.

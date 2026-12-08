@@ -34,6 +34,10 @@ Untuk setiap lensa cari dengan urutan: **Indonesia** (wajib, prioritas) → **As
    - Jalankan `python3 tools/build_viewer.py` (hasil: `viewer/dist/index.html`, jangan di-commit).
    - Ambil versi live dengan `get_artifact` (slug di atas), lalu publikasikan dengan `publish_files`: slug di atas, `base_version` = versi live, files `[{as: "index.html", path: <path absolut viewer/dist/index.html>}]`, label `brief YYYY-MM-DD {pagi|sore}`. Sertakan `shared_live` bila nilai `read` bukan `owner`.
    - Jika alat artifact tidak tersedia atau publikasi gagal, jangan diulang berkali-kali; tulis di ringkasan akhir bahwa viewer belum diperbarui beserta alasannya.
+10. Kirim versi email compact brief ini, setelah push berhasil (langkah 9 boleh gagal, langkah ini tetap dijalankan). Pemilik repo sudah menyetujui langkah ini.
+   - Jalankan `python3 tools/build_email.py intel/YYYY/MM/YYYY-MM-DD-{pagi|sore}.md` (hasil: `email/dist/subject.txt`, `body.html`, `body.txt`; jangan di-commit). Skrip ini otomatis menghilangkan lensa, produk, dan bagian yang tidak punya sinyal baru.
+   - Kirim dengan alat Gmail `send_message`: `to` = `["y.aditiawarman@gmail.com"]` saja (jangan tambah penerima lain), `subject` = isi `subject.txt`, `htmlBody` = isi `body.html`, `body` = isi `body.txt`. Salin isi file apa adanya, jangan diringkas atau diubah.
+   - Kirim satu kali per sesi. Jika alat Gmail tidak tersedia atau pengiriman gagal, jangan diulang berkali-kali; tulis di ringkasan akhir bahwa email belum terkirim beserta alasannya.
 
 ## 5. Aturan kualitas
 - Verifikasi tanggal; jangan masukkan berita lama sebagai berita baru.

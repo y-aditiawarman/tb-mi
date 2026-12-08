@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Brief Intelijen TB</title>
-<meta name="claude:search" content="Pembaca brief intelijen pasar transaction banking harian, edisi pagi dan sore. Pilih tanggal, ganti tab Pagi atau Sore, dan baca temuan per produk di kolom utama, sementara ringkasan eksekutif, rekomendasi aksi, dan temuan berdampak tinggi tampil di kolom kanan. Mirip pembaca newsletter atau arsip laporan harian.">
+<title>TB Daily Intelligence Brief</title>
+<meta name="claude:search" content="Reader for daily transaction banking market intelligence briefs, with morning and afternoon editions. Pick a date, switch between the Morning and Afternoon tabs, and read findings by product in the main column, while the executive summary, recommended actions and high-impact findings sit in a right-hand column. Briefs are written in Bahasa Indonesia. Like a newsletter reader or daily report archive.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
 <style>
@@ -91,23 +91,23 @@ aside em{color:var(--railmute)}
 <body>
 <header class="top">
   <div class="bar">
-    <div class="brand">Brief Intelijen Transaction Banking<small>Bale Korpora · CM · TF · SCF · BG</small></div>
+    <div class="brand">Transaction Banking Daily Intelligence Brief<small>Bale Korpora · CM · TF · SCF · BG</small></div>
     <div class="ctl">
-      <button class="ib" id="prev" aria-label="Brief sebelumnya">‹</button>
-      <input type="date" id="date" aria-label="Pilih tanggal">
-      <button class="ib" id="next" aria-label="Brief berikutnya">›</button>
-      <button class="ib" id="latest">Terbaru</button>
+      <button class="ib" id="prev" aria-label="Previous brief">‹</button>
+      <input type="date" id="date" aria-label="Pick a date">
+      <button class="ib" id="next" aria-label="Next brief">›</button>
+      <button class="ib" id="latest">Latest</button>
     </div>
-    <div class="tabs" role="tablist" aria-label="Edisi">
-      <button class="tab" role="tab" id="t-pagi" data-slot="pagi">Pagi</button>
-      <button class="tab" role="tab" id="t-sore" data-slot="sore">Sore</button>
+    <div class="tabs" role="tablist" aria-label="Edition">
+      <button class="tab" role="tab" id="t-pagi" data-slot="pagi">Morning</button>
+      <button class="tab" role="tab" id="t-sore" data-slot="sore">Afternoon</button>
     </div>
   </div>
-  <nav class="recent" id="recent" aria-label="Tanggal terbaru"></nav>
+  <nav class="recent" id="recent" aria-label="Recent dates"></nav>
 </header>
 <div class="wrap">
-  <main id="main"><p class="empty">Memuat brief…</p></main>
-  <aside id="rail" aria-label="Hal penting"></aside>
+  <main id="main" lang="id"><p class="empty" lang="en">Loading brief…</p></main>
+  <aside id="rail" aria-label="Key points"></aside>
   <p class="foot" id="foot"></p>
 </div>
 <script>
@@ -119,12 +119,13 @@ const byKey=Object.fromEntries(briefs.map(b=>[keyOf(b),b]));
 const dates=[...new Set(briefs.map(b=>b.date))];
 const latest=briefs[briefs.length-1];
 const PROD={CM:'Cash Management',TF:'Trade Finance',SCF:'Supply Chain Financing',BG:'Bank Guarantee'};
+const SLOT={pagi:'Morning',sore:'Afternoon'};
 const TEAM={CI:'Competitive Intel',CU:'Customer Understanding',PI:'Product Intel',MU:'Market Understanding'};
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const slug=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
-const fmtDate=d=>{const [y,m,dd]=d.split('-').map(Number);return new Date(Date.UTC(y,m-1,dd)).toLocaleDateString('id-ID',{weekday:'long',day:'numeric',month:'long',year:'numeric',timeZone:'UTC'})};
-const fmtShort=d=>{const [y,m,dd]=d.split('-').map(Number);return new Date(Date.UTC(y,m-1,dd)).toLocaleDateString('id-ID',{weekday:'short',day:'numeric',month:'short',timeZone:'UTC'})};
+const fmtDate=d=>{const [y,m,dd]=d.split('-').map(Number);return new Date(Date.UTC(y,m-1,dd)).toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric',timeZone:'UTC'})};
+const fmtShort=d=>{const [y,m,dd]=d.split('-').map(Number);return new Date(Date.UTC(y,m-1,dd)).toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short',timeZone:'UTC'})};
 
 function inline(t){
   let s=esc(t);
@@ -182,8 +183,8 @@ function render(key){
   for(const c of $('recent').children)c.classList.toggle('on',c.dataset.d===d);
   if(!b){
     const near=briefs.filter(x=>x.date<=d).pop()||briefs[0];
-    $('main').innerHTML='<div class="empty"><p class="big">Belum ada brief</p><p>Tidak ada brief untuk '+esc(fmtDate(d))+'.</p>'+(near?'<p><a href="#'+esc(keyOf(near))+'">Buka brief terdekat: '+esc(fmtShort(near.date))+' '+esc(near.slot)+'</a></p>':'')+'</div>';
-    $('rail').innerHTML='<h2>Hal penting</h2><p>Pilih tanggal yang memiliki brief.</p>';return}
+    $('main').innerHTML='<div class="empty" lang="en"><p class="big">No brief yet</p><p>There is no brief for '+esc(fmtDate(d))+'.</p>'+(near?'<p><a href="#'+esc(keyOf(near))+'">Open the nearest brief: '+esc(fmtShort(near.date))+' '+esc(SLOT[near.slot])+'</a></p>':'')+'</div>';
+    $('rail').innerHTML='<h2>Key points</h2><p>Pick a date that has a brief.</p>';return}
   const {head,secs}=split(b.md);
   const exec=secs.find(s=>/ringkasan eksekutif/i.test(s.title));
   const rest=secs.filter(s=>s!==exec);
@@ -191,16 +192,16 @@ function render(key){
   const cnt=p=>sig.filter(s=>s.product===p).length;
   const toc=rest.map(s=>{const code=Object.keys(PROD).find(k=>PROD[k]===s.title);const n=code?cnt(code):0;
     return '<a href="#'+slug(s.title)+'" data-in="1">'+esc(s.title)+(n?'<b>'+n+'</b>':'')+'</a>'}).join('');
-  $('main').innerHTML=md(head)+'<nav class="toc" aria-label="Bagian">'+toc+'</nav>'+rest.map(s=>md('## '+s.title+'\n'+s.body)).join('');
+  $('main').innerHTML=md(head)+'<nav class="toc" aria-label="Sections">'+toc+'</nav>'+rest.map(s=>md('## '+s.title+'\n'+s.body)).join('');
   const hi=sig.filter(s=>s.impact>=4).sort((a,c)=>c.impact-a.impact);
-  let rail='<h2>Hal penting</h2><div class="stats"><div><p class="big">'+sig.length+'</p><span>Temuan</span></div><div><p class="big hotn">'+hi.length+'</p><span>Dampak ≥4</span></div><div><p class="big">'+new Set(sig.map(s=>s.product)).size+'</p><span>Produk</span></div></div>';
-  if(hi.length)rail+='<h3>Temuan berdampak tinggi</h3><ul class="hl">'+hi.map(s=>'<li><a href="#'+esc(s.id)+'" data-in="1"><span class="k"><b>Dampak '+esc(s.impact)+'</b> · '+esc(s.product)+' · '+esc(TEAM[s.team]||s.team)+' · '+esc(s.region)+'</span>'+esc(s.title)+'</a></li>').join('')+'</ul>';
+  let rail='<h2>Key points</h2><div class="stats"><div><p class="big">'+sig.length+'</p><span>Findings</span></div><div><p class="big hotn">'+hi.length+'</p><span>Impact ≥4</span></div><div><p class="big">'+new Set(sig.map(s=>s.product)).size+'</p><span>Products</span></div></div>';
+  if(hi.length)rail+='<h3>High-impact findings</h3><ul class="hl">'+hi.map(s=>'<li><a href="#'+esc(s.id)+'" data-in="1"><span class="k"><b>Impact '+esc(s.impact)+'</b> · '+esc(s.product)+' · '+esc(TEAM[s.team]||s.team)+' · '+esc(s.region)+'</span>'+esc(s.title)+'</a></li>').join('')+'</ul>';
   if(exec){
     const [sum,rec]=exec.body.split(/\*\*Rekomendasi aksi[^*]*\*\*:?/);
-    rail+='<h3>Ringkasan eksekutif</h3>'+md(sum);
-    if(rec)rail+='<h3>Rekomendasi aksi untuk Bale Korpora</h3>'+md(rec)}
+    rail+='<h3>Executive summary</h3><div lang="id">'+md(sum)+'</div>';
+    if(rec)rail+='<h3>Recommended actions for Bale Korpora</h3><div lang="id">'+md(rec)+'</div>'}
   $('rail').innerHTML=rail;$('rail').scrollTop=0;
-  document.title='Brief '+slot+' '+fmtShort(d);
+  document.title=SLOT[slot]+' brief · '+fmtShort(d);
   window.scrollTo(0,0)}
 
 function go(key){if(location.hash!=='#'+key)location.hash=key;else render(key)}
@@ -208,7 +209,7 @@ function route(){
   const h=location.hash.slice(1);
   if(/^\d{4}-\d{2}-\d{2}-(pagi|sore)$/.test(h)){render(h);return}
   if(h&&cur&&document.getElementById(h))return;
-  if(latest)render(keyOf(latest));else $('main').innerHTML='<div class="empty"><p class="big">Belum ada brief</p></div>'}
+  if(latest)render(keyOf(latest));else $('main').innerHTML='<div class="empty" lang="en"><p class="big">No briefs yet</p></div>'}
 
 document.addEventListener('click',e=>{
   const a=e.target.closest('a[data-in]');if(!a)return;
@@ -227,9 +228,9 @@ $('latest').addEventListener('click',()=>go(keyOf(latest)));
 document.addEventListener('keydown',e=>{if(e.target.matches('input'))return;
   if(e.key==='ArrowLeft')$('prev').click();if(e.key==='ArrowRight')$('next').click()});
 if(dates.length){$('date').min=dates[0];$('date').max=dates[dates.length-1]}
-$('recent').innerHTML=dates.slice(-10).reverse().map((d,i)=>'<button data-d="'+esc(d)+'">'+(i===0?'<span class="new">Terbaru · </span>':'')+esc(fmtShort(d))+'</button>').join('');
+$('recent').innerHTML=dates.slice(-10).reverse().map((d,i)=>'<button data-d="'+esc(d)+'">'+(i===0?'<span class="new">Latest · </span>':'')+esc(fmtShort(d))+'</button>').join('');
 $('recent').addEventListener('click',e=>{const c=e.target.closest('button');if(!c)return;const d=c.dataset.d;go(d+'-'+(byKey[d+'-sore']?'sore':'pagi'))});
-$('foot').textContent=briefs.length+' brief tersimpan · '+(dates.length?fmtShort(dates[0])+' s/d '+fmtShort(dates[dates.length-1]):'')+(DATA.built?' · diperbarui '+DATA.built+' WIB':'')+' · sumber: repo tb-mi';
+$('foot').textContent=briefs.length+(briefs.length===1?' brief':' briefs')+' stored · '+(dates.length?fmtShort(dates[0])+' to '+fmtShort(dates[dates.length-1]):'')+(DATA.built?' · updated '+DATA.built+' WIB':'')+' · source: tb-mi repo';
 addEventListener('hashchange',route);
 route();
 }

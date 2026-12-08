@@ -30,7 +30,7 @@ Untuk setiap lensa cari dengan urutan: **Indonesia** (wajib, prioritas) → **As
    `{"id":"20261208-pagi-SCF-CI-1","date":"2026-12-08","slot":"pagi","product":"SCF","team":"CI","region":"ID","impact":4,"entities":["Bank Mandiri","Kopra"],"tags":["reverse factoring"],"title":"...","url":"...","brief":"intel/2026/12/2026-12-08-pagi.md"}`
 7. Perbarui `index/entities.md` bila muncul entitas baru atau perkembangan penting dari entitas yang sudah ada (tambahkan ID temuan).
 8. Commit dengan pesan `intel: YYYY-MM-DD {pagi|sore}` lalu push.
-9. Perbarui viewer brief (artifact "Brief Intelijen TB", slug `2bf12caf-1dd0-4ab3-a030-877fddd2769b`), setelah push berhasil. Pemilik repo sudah menyetujui langkah ini.
+9. Perbarui viewer brief (artifact "TB Daily Intelligence Brief", slug `2bf12caf-1dd0-4ab3-a030-877fddd2769b`), setelah push berhasil. Pemilik repo sudah menyetujui langkah ini.
    - Jalankan `python3 tools/build_viewer.py` (hasil: `viewer/dist/index.html`, jangan di-commit).
    - Ambil versi live dengan `get_artifact` (slug di atas), lalu publikasikan dengan `publish_files`: slug di atas, `base_version` = versi live, files `[{as: "index.html", path: <path absolut viewer/dist/index.html>}]`, label `brief YYYY-MM-DD {pagi|sore}`. Sertakan `shared_live` bila nilai `read` bukan `owner`.
    - Jika alat artifact tidak tersedia atau publikasi gagal, jangan diulang berkali-kali; tulis di ringkasan akhir bahwa viewer belum diperbarui beserta alasannya.

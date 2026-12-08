@@ -1,8 +1,9 @@
 # Viewer brief harian
 
 Halaman tunggal untuk membaca brief `intel/YYYY/MM/YYYY-MM-DD-{pagi|sore}.md`:
-pilih tanggal, tab Pagi/Sore, kolom kanan "Hal penting" (jumlah temuan, temuan dampak ≥4
+pilih tanggal, tab Morning/Afternoon (pagi/sore), kolom kanan "Key points" (jumlah temuan, temuan dampak ≥4
 dari `index/signals.jsonl`, Ringkasan Eksekutif dan Rekomendasi aksi). Default: brief terbaru.
+Bahasa: judul dan semua teks antarmuka dalam bahasa Inggris; isi brief tetap Bahasa Indonesia (permintaan Yoshi).
 Tautan langsung ke satu edisi: `#2026-12-08-pagi`.
 
 Artifact: https://claude.ai/artifact/6RibDs5YVZs2q6zWznYbu4 (slug `2bf12caf-1dd0-4ab3-a030-877fddd2769b`)

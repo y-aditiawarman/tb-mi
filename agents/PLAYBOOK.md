@@ -36,7 +36,7 @@ Untuk setiap lensa cari dengan urutan: **Indonesia** (wajib, prioritas) → **As
    - Jika alat artifact tidak tersedia atau publikasi gagal, jangan diulang berkali-kali; tulis di ringkasan akhir bahwa viewer belum diperbarui beserta alasannya.
 10. Kirim versi email compact brief ini, setelah push berhasil (langkah 9 boleh gagal, langkah ini tetap dijalankan). Pemilik repo sudah menyetujui langkah ini.
    - Jalankan `python3 tools/build_email.py intel/YYYY/MM/YYYY-MM-DD-{pagi|sore}.md` (hasil: `email/dist/subject.txt` dan `body.txt`; jangan di-commit). Skrip ini otomatis menghilangkan lensa, produk, dan bagian yang tidak punya sinyal baru. `body.txt` berformat WhatsApp (*tebal*, _miring_, emoji, URL polos) agar penerima bisa langsung copy-paste ke WhatsApp.
-   - Kirim dengan alat Gmail `send_message`: `to` = `["y.aditiawarman@gmail.com"]` saja (jangan tambah penerima lain), `subject` = isi `subject.txt`, `body` = isi `body.txt` (teks biasa; jangan isi `htmlBody` agar format WhatsApp tidak berubah). Salin isi file apa adanya, jangan diringkas atau diubah.
+   - Kirim dengan alat Gmail `send_message`: `to` = `["y.aditiawarman@gmail.com", "bilaimarals363@gmail.com"]` saja (jangan tambah atau ubah penerima), `subject` = isi `subject.txt`, `body` = isi `body.txt` (teks biasa; jangan isi `htmlBody` agar format WhatsApp tidak berubah). Salin isi file apa adanya, jangan diringkas atau diubah.
    - Kirim satu kali per sesi. Jika alat Gmail tidak tersedia atau pengiriman gagal, jangan diulang berkali-kali; tulis di ringkasan akhir bahwa email belum terkirim beserta alasannya.
 
 ## 5. Aturan kualitas

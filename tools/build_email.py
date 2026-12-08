@@ -17,6 +17,7 @@ import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 NAME = re.compile(r"^(\d{4}-\d{2}-\d{2})-(pagi|sore)\.md$")
+BRAND = "TB Daily Intelligence Brief"
 VIEWER_URL = "https://claude.ai/artifact/6RibDs5YVZs2q6zWznYbu4"
 REPO_URL = "https://github.com/y-aditiawarman/tb-mi/blob/main/"
 PRODUCTS = ["Cash Management", "Trade Finance", "Supply Chain Financing", "Bank Guarantee"]
@@ -115,6 +116,9 @@ def build(path):
     md = path.read_text(encoding="utf-8")
     rel = path.relative_to(ROOT).as_posix()
     title = md.splitlines()[0].lstrip("# ").strip()
+    m = re.match(r"Brief Intelijen (Pagi|Sore) — (\w+), (.+)", title)  # judul lama
+    if m:
+        title = f"{BRAND} — {m.group(1)}, {m.group(2)} {m.group(3)}"
     meta = next((l.lstrip("> ").strip() for l in md.splitlines() if l.startswith("> Periode")), "")
     sec = sections(md)
     items, recs = parse_exec(sec.get("Ringkasan Eksekutif", []))

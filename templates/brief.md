@@ -1,4 +1,4 @@
-# Brief Intelijen {Pagi|Sore} — {Hari}, {DD Bulan YYYY}
+# TB Daily Intelligence Brief — {Pagi|Sore}, {Hari} {DD Bulan YYYY}
 
 **Penulis:** WTD Market Intelligence Team · **⏱ {xx} menit baca**
 

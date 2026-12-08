@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Brief Intelijen TB</title>
+<meta name="claude:search" content="Pembaca brief intelijen pasar transaction banking harian, edisi pagi dan sore. Pilih tanggal, ganti tab Pagi atau Sore, dan baca temuan per produk di kolom utama, sementara ringkasan eksekutif, rekomendasi aksi, dan temuan berdampak tinggi tampil di kolom kanan. Mirip pembaca newsletter atau arsip laporan harian.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm intelligence desk, a newspaper's morning edition for one bank team.
+   IDEA: an edition archive: pick the day, flip pagi/sore, the front-page box sits on the right.
+   PICTURE: the brief itself, set as a printed column, with a tinted "halaman depan" rail.
+   COLOUR and TYPE: ice ground, ink text, one hot pink for high impact; Space Grotesk heads, Inter body.
+   LAYOUT: control strip on top, reading column left, sticky important rail right; stacks under 960px. */
+:root{color-scheme:light dark;
+--bg:light-dark(#dff1f7,#041a23);--paper:light-dark(#ffffff,#082a37);--ink:light-dark(#06222e,#e3f2f7);
+--mute:light-dark(#4b6874,#93b3bf);--line:light-dark(#b9dbe6,#14465a);--rail:light-dark(#06222e,#0d3646);
+--railink:#e3f2f7;--railmute:#9cc0cc;--hot:#ff2e7e;--hotsoft:light-dark(#ffe3ee,#4a1029);--chip:light-dark(#eef8fb,#0b3242)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:130px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.brand,.tab,.big{font-family:"Space Grotesk",Inter,sans-serif}
+a{color:inherit;text-decoration-color:var(--hot);text-underline-offset:3px}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:12px max(4vw,16px)}
+.bar{max-width:1320px;margin:auto;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center}
+.brand{font-weight:600;font-size:17px;margin-right:auto;white-space:nowrap}
+.brand small{display:block;font:500 13px Inter,sans-serif;color:var(--mute)}
+.ctl{display:flex;gap:6px;align-items:center}
+.ib{height:44px;min-width:44px;border:1px solid var(--line);background:var(--paper);border-radius:10px;cursor:pointer;padding:0 12px}
+.ib:disabled{opacity:.4;cursor:default}
+input[type=date]{height:44px;border:1px solid var(--line);background:var(--paper);border-radius:10px;padding:0 10px;font-size:16px}
+.tabs{display:flex;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:3px}
+.tab{border:0;background:none;height:38px;padding:0 18px;border-radius:9px;font-weight:600;cursor:pointer}
+.tab[aria-selected=true]{background:var(--ink);color:var(--bg)}
+.tab:disabled{opacity:.35;cursor:default}
+.recent{max-width:1320px;margin:8px auto 0;display:flex;gap:6px;overflow-x:auto;padding-bottom:2px}
+.recent button{flex:none;border:1px solid var(--line);background:var(--chip);border-radius:999px;height:32px;padding:0 12px;font-size:13px;cursor:pointer;white-space:nowrap}
+.recent button.on{border-color:var(--hot);box-shadow:inset 0 0 0 1px var(--hot)}
+.recent .new{color:var(--hot);font-weight:600}
+.wrap{max-width:1320px;margin:auto;padding:24px max(4vw,16px) 64px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:28px;align-items:start}
+main{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:clamp(20px,3.4vw,44px)}
+main h1{font-size:clamp(28px,3.6vw,44px);line-height:1.08;margin:0 0 10px;text-wrap:balance;font-weight:600}
+.meta{color:var(--mute);font-size:14px;margin:0 0 6px}
+.toc{display:flex;flex-wrap:wrap;gap:6px;margin:18px 0 8px}
+.toc a{font-size:13px;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:5px 11px;background:var(--chip);white-space:nowrap}
+.toc b{color:var(--hot);margin-left:4px}
+main h2{font-size:26px;line-height:1.15;margin:40px 0 4px;padding-top:18px;border-top:2px solid var(--ink)}
+main h3{font-size:14px;font-family:Inter,sans-serif;font-weight:600;color:var(--mute);margin:20px 0 6px}
+main p,main li{max-width:72ch}
+main ul{padding-left:0;list-style:none;margin:0}
+main ul>li{padding:12px 0 12px 14px;border-left:3px solid var(--line);margin:8px 0}
+main ul>li.hi{border-left-color:var(--hot)}
+main ul>li.flash{background:var(--hotsoft);transition:background .4s}
+main ol{padding-left:22px}
+blockquote{margin:14px 0;padding:10px 16px;background:var(--chip);border-radius:10px;font-size:15px}
+blockquote p{margin:4px 0}
+.none{color:var(--mute);font-size:14px;margin:0}
+.imp{display:inline-block;font-size:12px;font-weight:600;padding:1px 8px;border-radius:999px;background:var(--chip);border:1px solid var(--line);white-space:nowrap}
+.imp.h{background:var(--hot);border-color:var(--hot);color:#fff}
+em{color:var(--mute)}
+li em:first-child,li br+em{color:var(--ink);font-style:normal;font-weight:600}
+aside{position:sticky;top:130px;max-height:calc(100vh - 150px);overflow:auto;background:var(--rail);color:var(--railink);border-radius:16px;padding:24px 22px}
+aside h2{font-size:20px;margin:0 0 12px}
+aside h3{font:600 13px Inter,sans-serif;color:var(--railmute);margin:22px 0 8px}
+aside a{text-decoration-color:var(--hot)}
+.big{font-size:44px;font-weight:600;line-height:1;margin:0}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:18px}
+.stats div{background:rgba(255,255,255,.06);border-radius:10px;padding:10px}
+.stats span{font-size:12px;color:var(--railmute)}
+.stats .hotn{color:var(--hot)}
+.hl{list-style:none;padding:0;margin:0}
+.hl li{margin:0 0 8px}
+.hl a{display:block;text-decoration:none;padding:10px 12px;border-radius:10px;background:rgba(255,255,255,.06);font-size:14px;line-height:1.4}
+.hl a:hover{background:rgba(255,46,126,.18)}
+.hl .k{display:block;font-size:12px;color:var(--railmute);margin-bottom:2px}
+.hl .k b{color:var(--hot)}
+aside ol,aside ul{padding-left:20px;font-size:14px;line-height:1.55}
+aside li{margin:0 0 10px}
+aside em{color:var(--railmute)}
+.empty{text-align:center;padding:60px 10px;color:var(--mute)}
+.empty .big{color:var(--ink);font-size:28px;margin-bottom:10px}
+.foot{grid-column:1/-1;color:var(--mute);font-size:13px}
+@media(max-width:960px){.wrap{grid-template-columns:minmax(0,1fr)}aside{position:static;max-height:none;order:-1}html{scroll-padding-top:20px}.top{position:static}}
+@media(max-width:600px){.brand{width:100%}.ctl{flex:1}input[type=date]{flex:1}.tabs{width:100%}.tab{flex:1}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="bar">
+    <div class="brand">Brief Intelijen Transaction Banking<small>Bale Korpora · CM · TF · SCF · BG</small></div>
+    <div class="ctl">
+      <button class="ib" id="prev" aria-label="Brief sebelumnya">‹</button>
+      <input type="date" id="date" aria-label="Pilih tanggal">
+      <button class="ib" id="next" aria-label="Brief berikutnya">›</button>
+      <button class="ib" id="latest">Terbaru</button>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Edisi">
+      <button class="tab" role="tab" id="t-pagi" data-slot="pagi">Pagi</button>
+      <button class="tab" role="tab" id="t-sore" data-slot="sore">Sore</button>
+    </div>
+  </div>
+  <nav class="recent" id="recent" aria-label="Tanggal terbaru"></nav>
+</header>
+<div class="wrap">
+  <main id="main"><p class="empty">Memuat brief…</p></main>
+  <aside id="rail" aria-label="Hal penting"></aside>
+  <p class="foot" id="foot"></p>
+</div>
+<script>
+{
+const DATA=/*__DATA__*/{"built":"","briefs":[],"signals":[]};
+const briefs=DATA.briefs.slice().sort((a,b)=>(a.date+a.slot).localeCompare(b.date+b.slot));
+const keyOf=b=>b.date+'-'+b.slot;
+const byKey=Object.fromEntries(briefs.map(b=>[keyOf(b),b]));
+const dates=[...new Set(briefs.map(b=>b.date))];
+const latest=briefs[briefs.length-1];
+const PROD={CM:'Cash Management',TF:'Trade Finance',SCF:'Supply Chain Financing',BG:'Bank Guarantee'};
+const TEAM={CI:'Competitive Intel',CU:'Customer Understanding',PI:'Product Intel',MU:'Market Understanding'};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const slug=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const fmtDate=d=>{const [y,m,dd]=d.split('-').map(Number);return new Date(Date.UTC(y,m-1,dd)).toLocaleDateString('id-ID',{weekday:'long',day:'numeric',month:'long',year:'numeric',timeZone:'UTC'})};
+const fmtShort=d=>{const [y,m,dd]=d.split('-').map(Number);return new Date(Date.UTC(y,m-1,dd)).toLocaleDateString('id-ID',{weekday:'short',day:'numeric',month:'short',timeZone:'UTC'})};
+
+function inline(t){
+  let s=esc(t);
+  s=s.replace(/`([^`]+)`/g,'<code>$1</code>');
+  s=s.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g,(m,txt,url)=>{
+    const u=url.replace(/&amp;/g,'&');
+    if(/^https?:\/\//i.test(u))return '<a href="'+esc(u)+'" target="_blank" rel="noopener">'+txt+'</a>';
+    if(/^#[\w-]+$/.test(u))return '<a href="'+esc(u)+'" data-in="1">'+txt+'</a>';
+    return txt});
+  s=s.replace(/\*\*([^*]+)\*\*/g,'<strong>$1</strong>');
+  s=s.replace(/(^|[^*\w])\*([^*\n]+)\*(?!\w)/g,'$1<em>$2</em>');
+  s=s.replace(/Dampak ([1-5])\b/g,(m,n)=>'<span class="imp'+(n>=4?' h':'')+'">Dampak '+n+'</span>');
+  return s}
+
+function md(src){
+  const L=src.replace(/\r/g,'').split('\n');let out='',i=0;
+  while(i<L.length){
+    const l=L[i];
+    if(!l.trim()||/^\*\*Loncat ke:\*\*/.test(l)||/^\[↑ kembali ke atas\]/.test(l)){i++;continue}
+    let m;
+    if(m=l.match(/^(#{1,3})\s+(.*)$/)){const n=m[1].length;out+='<h'+n+' id="'+slug(m[2])+'">'+inline(m[2])+'</h'+n+'>';i++;continue}
+    if(/^>\s?/.test(l)){let q='';while(i<L.length&&/^>\s?/.test(L[i])){q+='<p>'+inline(L[i].replace(/^>\s?/,''))+'</p>';i++}out+='<blockquote>'+q+'</blockquote>';continue}
+    if(/^\s*([-*]|\d+\.)\s+/.test(l)){
+      const ord=/^\s*\d+\./.test(l);let items=[];
+      while(i<L.length&&L[i].trim()){
+        if(/^\s*([-*]|\d+\.)\s+/.test(L[i])&&!/^\s{2,}/.test(L[i]))items.push(L[i].replace(/^\s*([-*]|\d+\.)\s+/,''));
+        else if(/^\s{2,}\S/.test(L[i])&&items.length)items[items.length-1]+='\n'+L[i].trim();
+        else break;
+        i++}
+      out+=ord?'<ol>':'<ul>';
+      for(const it of items){
+        const id=(it.match(/^\*\*\[([\w-]+)\]/)||[])[1];
+        const hi=(it.split('\n')[0].match(/Dampak ([1-5])/)||[])[1]>=4;
+        out+='<li'+(id?' id="'+esc(id)+'"':'')+(hi?' class="hi"':'')+'>'+it.split('\n').map(inline).join('<br>')+'</li>'}
+      out+=ord?'</ol>':'</ul>';continue}
+    if(/^Tidak ada sinyal baru\.?$/.test(l.trim())){out+='<p class="none">Tidak ada sinyal baru.</p>';i++;continue}
+    let p=[];while(i<L.length&&L[i].trim()&&!/^(#{1,3}\s|>|\s*([-*]|\d+\.)\s)/.test(L[i])){p.push(L[i]);i++}
+    out+='<p>'+p.map(inline).join('<br>')+'</p>'}
+  return out}
+
+function split(src){
+  const parts=src.split(/\n(?=## )/);const head=parts.shift();
+  const secs=parts.map(p=>{const t=p.match(/^## (.*)/)[1].trim();return {title:t,body:p.replace(/^## .*\n?/,'')}});
+  return {head,secs}}
+
+let cur=null;
+function render(key){
+  const b=byKey[key];cur=b;
+  const d=b?b.date:key.slice(0,10),slot=b?b.slot:key.slice(11);
+  $('date').value=d;
+  for(const s of ['pagi','sore']){const t=$('t-'+s),has=!!byKey[d+'-'+s];t.disabled=!has;t.setAttribute('aria-selected',String(s===slot&&has))}
+  const ix=b?briefs.indexOf(b):-1;
+  $('prev').disabled=!b||ix<=0;$('next').disabled=!b||ix>=briefs.length-1;
+  $('latest').disabled=b===latest;
+  for(const c of $('recent').children)c.classList.toggle('on',c.dataset.d===d);
+  if(!b){
+    const near=briefs.filter(x=>x.date<=d).pop()||briefs[0];
+    $('main').innerHTML='<div class="empty"><p class="big">Belum ada brief</p><p>Tidak ada brief untuk '+esc(fmtDate(d))+'.</p>'+(near?'<p><a href="#'+esc(keyOf(near))+'">Buka brief terdekat: '+esc(fmtShort(near.date))+' '+esc(near.slot)+'</a></p>':'')+'</div>';
+    $('rail').innerHTML='<h2>Hal penting</h2><p>Pilih tanggal yang memiliki brief.</p>';return}
+  const {head,secs}=split(b.md);
+  const exec=secs.find(s=>/ringkasan eksekutif/i.test(s.title));
+  const rest=secs.filter(s=>s!==exec);
+  const sig=DATA.signals.filter(s=>s.brief===b.path);
+  const cnt=p=>sig.filter(s=>s.product===p).length;
+  const toc=rest.map(s=>{const code=Object.keys(PROD).find(k=>PROD[k]===s.title);const n=code?cnt(code):0;
+    return '<a href="#'+slug(s.title)+'" data-in="1">'+esc(s.title)+(n?'<b>'+n+'</b>':'')+'</a>'}).join('');
+  $('main').innerHTML=md(head)+'<nav class="toc" aria-label="Bagian">'+toc+'</nav>'+rest.map(s=>md('## '+s.title+'\n'+s.body)).join('');
+  const hi=sig.filter(s=>s.impact>=4).sort((a,c)=>c.impact-a.impact);
+  let rail='<h2>Hal penting</h2><div class="stats"><div><p class="big">'+sig.length+'</p><span>Temuan</span></div><div><p class="big hotn">'+hi.length+'</p><span>Dampak ≥4</span></div><div><p class="big">'+new Set(sig.map(s=>s.product)).size+'</p><span>Produk</span></div></div>';
+  if(hi.length)rail+='<h3>Temuan berdampak tinggi</h3><ul class="hl">'+hi.map(s=>'<li><a href="#'+esc(s.id)+'" data-in="1"><span class="k"><b>Dampak '+esc(s.impact)+'</b> · '+esc(s.product)+' · '+esc(TEAM[s.team]||s.team)+' · '+esc(s.region)+'</span>'+esc(s.title)+'</a></li>').join('')+'</ul>';
+  if(exec){
+    const [sum,rec]=exec.body.split(/\*\*Rekomendasi aksi[^*]*\*\*:?/);
+    rail+='<h3>Ringkasan eksekutif</h3>'+md(sum);
+    if(rec)rail+='<h3>Rekomendasi aksi untuk Bale Korpora</h3>'+md(rec)}
+  $('rail').innerHTML=rail;$('rail').scrollTop=0;
+  document.title='Brief '+slot+' '+fmtShort(d);
+  window.scrollTo(0,0)}
+
+function go(key){if(location.hash!=='#'+key)location.hash=key;else render(key)}
+function route(){
+  const h=location.hash.slice(1);
+  if(/^\d{4}-\d{2}-\d{2}-(pagi|sore)$/.test(h)){render(h);return}
+  if(h&&cur&&document.getElementById(h))return;
+  if(latest)render(keyOf(latest));else $('main').innerHTML='<div class="empty"><p class="big">Belum ada brief</p></div>'}
+
+document.addEventListener('click',e=>{
+  const a=e.target.closest('a[data-in]');if(!a)return;
+  e.preventDefault();const el=document.getElementById(a.getAttribute('href').slice(1));
+  if(el){el.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+    document.querySelectorAll('li.flash').forEach(x=>x.classList.remove('flash'));
+    if(el.tagName==='LI'){el.classList.add('flash');setTimeout(()=>el.classList.remove('flash'),2500)}}
+});
+document.addEventListener('click',e=>{const a=e.target.closest('.empty a');if(a){e.preventDefault();go(a.getAttribute('href').slice(1))}});
+$('date').addEventListener('change',e=>{const d=e.target.value;if(!d)return;
+  const s=cur&&byKey[d+'-'+cur.slot]?cur.slot:(byKey[d+'-sore']?'sore':'pagi');go(d+'-'+s)});
+for(const s of ['pagi','sore'])$('t-'+s).addEventListener('click',()=>go($('date').value+'-'+s));
+$('prev').addEventListener('click',()=>{const i=briefs.indexOf(cur);if(i>0)go(keyOf(briefs[i-1]))});
+$('next').addEventListener('click',()=>{const i=briefs.indexOf(cur);if(i<briefs.length-1)go(keyOf(briefs[i+1]))});
+$('latest').addEventListener('click',()=>go(keyOf(latest)));
+document.addEventListener('keydown',e=>{if(e.target.matches('input'))return;
+  if(e.key==='ArrowLeft')$('prev').click();if(e.key==='ArrowRight')$('next').click()});
+if(dates.length){$('date').min=dates[0];$('date').max=dates[dates.length-1]}
+$('recent').innerHTML=dates.slice(-10).reverse().map((d,i)=>'<button data-d="'+esc(d)+'">'+(i===0?'<span class="new">Terbaru · </span>':'')+esc(fmtShort(d))+'</button>').join('');
+$('recent').addEventListener('click',e=>{const c=e.target.closest('button');if(!c)return;const d=c.dataset.d;go(d+'-'+(byKey[d+'-sore']?'sore':'pagi'))});
+$('foot').textContent=briefs.length+' brief tersimpan · '+(dates.length?fmtShort(dates[0])+' s/d '+fmtShort(dates[dates.length-1]):'')+(DATA.built?' · diperbarui '+DATA.built+' WIB':'')+' · sumber: repo tb-mi';
+addEventListener('hashchange',route);
+route();
+}
+</script>
+</body>
+</html>

@@ -17,7 +17,6 @@ import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 NAME = re.compile(r"^(\d{4}-\d{2}-\d{2})-(pagi|sore)\.md$")
-BRAND = "TB Daily Intelligence Brief"
 VIEWER_URL = "https://claude.ai/artifact/6RibDs5YVZs2q6zWznYbu4"
 REPO_URL = "https://github.com/y-aditiawarman/tb-mi/blob/main/"
 PRODUCTS = ["Cash Management", "Trade Finance", "Supply Chain Financing", "Bank Guarantee"]
@@ -118,7 +117,7 @@ def build(path):
     title = md.splitlines()[0].lstrip("# ").strip()
     m = re.match(r"Brief Intelijen (Pagi|Sore) — (\w+), (.+)", title)  # judul lama
     if m:
-        title = f"{BRAND} — {m.group(1)}, {m.group(2)} {m.group(3)}"
+        title = f"Brief {m.group(1)} — {m.group(2)}, {m.group(3)}"
     meta = next((l.lstrip("> ").strip() for l in md.splitlines() if l.startswith("> Periode")), "")
     sec = sections(md)
     items, recs = parse_exec(sec.get("Ringkasan Eksekutif", []))
@@ -129,7 +128,7 @@ def build(path):
     n_high = sum(1 for _, l in products for _, s in l for x in s if x["impact"] >= 4)
     subject = f"{title} · {n_sig} sinyal, {n_high} dampak tinggi"
 
-    t = [f"📊 {bold(title)}", f"_WTD Market Intelligence Team_",
+    t = [f"📊 {bold(title)}", "_WTD Market Intelligence_",
          f"{n_sig} sinyal · {n_high} dampak tinggi", ""]
     if items:
         t.append("📌 *RINGKASAN EKSEKUTIF*")

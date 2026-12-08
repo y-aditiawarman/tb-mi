@@ -1,6 +1,6 @@
-# TB Daily Intelligence Brief — {Pagi|Sore}, {Hari} {DD Bulan YYYY}
+# Brief {Pagi|Sore} — {Hari}, {DD Bulan YYYY}
 
-**Penulis:** WTD Market Intelligence Team · **⏱ {xx} menit baca**
+**Penulis:** WTD Market Intelligence · **⏱ {xx} menit baca**
 
 > Periode pantau: {waktu} s/d {waktu} WIB · Temuan: {n} · Dampak tinggi (≥4): {n}
 

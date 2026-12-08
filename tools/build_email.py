@@ -17,7 +17,6 @@ import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 NAME = re.compile(r"^(\d{4}-\d{2}-\d{2})-(pagi|sore)\.md$")
-VIEWER_URL = "https://claude.ai/artifact/6RibDs5YVZs2q6zWznYbu4"
 REPO_URL = "https://github.com/y-aditiawarman/tb-mi/blob/main/"
 PRODUCTS = ["Cash Management", "Trade Finance", "Supply Chain Financing", "Bank Guarantee"]
 LENS = {"Competitive Intelligence": "CI", "Customer Understanding": "CU",
@@ -153,7 +152,6 @@ def build(path):
         t.append("👀 *PANTAUAN LANJUTAN*")
         t += [f"• {plain(w)}" for w in watch]
         t.append("")
-    t.append(f"📖 Brief lengkap: {VIEWER_URL}")
     t.append("_Versi ringkas; bagian tanpa sinyal baru tidak ditampilkan._")
 
     out = ROOT / "email" / "dist"

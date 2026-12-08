@@ -7,9 +7,10 @@ Hasil:      email/dist/subject.txt, email/dist/body.txt
             bisa langsung di-copy-paste ke WhatsApp. Kirim lewat Gmail, lihat langkah 10 di agents/PLAYBOOK.md.
 
 Aturan compact:
-- Ringkasan eksekutif: hanya kalimat utama (bagian tebal) tiap butir + rekomendasi aksi.
-- Per temuan: judul, wilayah, dampak, tautan sumber, dan kalimat pertama "So what".
-- Lensa, produk, atau bagian tanpa sinyal baru dihilangkan.
+- Ringkasan eksekutif: hanya kalimat utama (bagian tebal) tiap butir, tanpa label dampak.
+- Temuan dikelompokkan per produk lalu per lensa (nama lensa lengkap, tidak disingkat).
+- Per temuan: judul, kalimat pertama "So what", dan tautan sumber. Tanpa kata "sinyal"/"dampak".
+- Tanpa rekomendasi aksi dan tanpa footer. Lensa/produk tanpa temuan baru dihilangkan.
 """
 import pathlib
 import re
@@ -61,7 +62,7 @@ def parse_signals(lines):
     lenses, lens, sig = [], None, None
     for line in lines:
         if line.startswith("### "):
-            lens = LENS.get(line[4:].strip(), line[4:].strip())
+            lens = line[4:].strip()
             lenses.append((lens, []))
             sig = None
             continue
@@ -102,12 +103,16 @@ def bullets(lines):
     return [l.strip()[2:] for l in lines if l.strip().startswith("- ")]
 
 
+def clean_exec(text):
+    """Buang penanda dampak, mis. '(catch-up, dampak 4)' -> '(catch-up)', '(dampak 3)' -> ''."""
+    text = re.sub(r",?\s*dampak\s*\d", "", text, flags=re.I)
+    text = re.sub(r"\(\s*\)", "", text)
+    return re.sub(r"\s+([.,])", r"\1", text).strip()
+
+
 def bold(text):
     """Teks tebal WhatsApp; buang tanda * di dalamnya agar format tidak rusak."""
     return f"*{plain(text).strip()}*"
-
-
-IMPACT_ICON = {5: "🔴", 4: "🔴", 3: "🟠", 2: "⚪", 1: "⚪"}
 
 
 def build(path):
@@ -123,36 +128,32 @@ def build(path):
     products = [(p, parse_signals(sec[p])) for p in PRODUCTS if p in sec]
     products = [(p, l) for p, l in products if l]
     watch = bullets(sec.get("Pantauan Lanjutan", []))
-    n_sig = sum(len(s) for _, l in products for _, s in l)
-    n_high = sum(1 for _, l in products for _, s in l for x in s if x["impact"] >= 4)
-    subject = f"{title} · {n_sig} sinyal, {n_high} dampak tinggi"
+    subject = title
 
-    t = [f"📊 {bold(title)}", "_WTD Market Intelligence_",
-         f"{n_sig} sinyal · {n_high} dampak tinggi", ""]
+    t = [f"📊 {bold(title)}", "_WTD Market Intelligence_", ""]
+    items = [clean_exec(it) for it in items if not re.search(r"tidak ada sinyal", it, re.I)]
     if items:
         t.append("📌 *RINGKASAN EKSEKUTIF*")
         t += [f"{i}. {plain(it)}" for i, it in enumerate(items, 1)]
         t.append("")
-    if recs:
-        t.append("✅ *REKOMENDASI AKSI*")
-        t += [f"• {bold(k)} {plain(v)}" if k else f"• {plain(v)}" for k, v in recs]
-        t.append("")
     for prod, lenses in products:
         t.append(f"▪️ *{prod.upper()}*")
-        flat = sorted(((lens, s) for lens, sigs in lenses for s in sigs), key=lambda x: -x[1]["impact"])
-        for lens, s in flat:
-            t.append(f"{IMPACT_ICON.get(s['impact'], '⚪')} {bold(s['title'])}")
-            t.append(f"_Dampak {s['impact']} · {lens} · {s['region']}_")
-            if s["sowhat"]:
-                t.append(f"→ {plain(s['sowhat'])}")
-            if s["source"]:
-                t.append(f"🔗 {s['source'][0]}: {s['source'][1]}")
+        order = {name: i for i, name in enumerate(LENS)}
+        for lens, sigs in sorted(lenses, key=lambda x: order.get(x[0], 99)):
+            t.append(f"_{lens}_")
+            for s in sorted(sigs, key=lambda x: -x["impact"]):
+                t.append(f"• {bold(s['title'])}")
+                if s["sowhat"]:
+                    t.append(f"  → {plain(s['sowhat'])}")
+                if s["source"]:
+                    t.append(f"  🔗 {s['source'][0]}: {s['source'][1]}")
             t.append("")
     if watch:
         t.append("👀 *PANTAUAN LANJUTAN*")
         t += [f"• {plain(w)}" for w in watch]
         t.append("")
-    t.append("_Versi ringkas; bagian tanpa sinyal baru tidak ditampilkan._")
+    while t and not t[-1]:
+        t.pop()
 
     out = ROOT / "email" / "dist"
     out.mkdir(parents=True, exist_ok=True)
@@ -160,7 +161,7 @@ def build(path):
         (out / old).unlink(missing_ok=True)
     (out / "subject.txt").write_text(subject, encoding="utf-8")
     (out / "body.txt").write_text("\n".join(t), encoding="utf-8")
-    print(f"{rel} -> email/dist/ · {n_sig} sinyal di {len(products)} produk · subjek: {subject}")
+    print(f"{rel} -> email/dist/ · {len(products)} produk · subjek: {subject}")
 
 
 if __name__ == "__main__":

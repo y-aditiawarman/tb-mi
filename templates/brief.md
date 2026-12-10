@@ -6,6 +6,8 @@
 
 **Loncat ke:** [Ringkasan Eksekutif](#ringkasan-eksekutif) · [Cash Management](#cash-management) · [Trade Finance](#trade-finance) · [Supply Chain Financing](#supply-chain-financing) · [Bank Guarantee](#bank-guarantee) · [Pantauan Lanjutan](#pantauan-lanjutan)
 
+<!-- Cakupan: segmen korporasi saja. Jangan masukkan topik terkecuali di PLAYBOOK bagian 1a (CM: EDC/ATM/QRIS/ritel; SCF: FLPP/KPR/KUR/UMKM/usaha kecil). -->
+
 ## Ringkasan Eksekutif
 1. ...
 **Rekomendasi aksi untuk Bale Korpora:** ...

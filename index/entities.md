@@ -3,7 +3,7 @@
 | Entitas | Tipe | Produk | Temuan terkait |
 |---|---|---|---|
 | Pemerintah RI / Himbara (DHE SDA; revisi PP 21/2026 target terbit pekan 7 Des) | Regulasi | TF | 20261207-sore-TF-MU-1, 20261208-pagi-TF-MU-1, 20261209-pagi-TF-MU-1 |
-| Bank Indonesia (BI-Rate 6%, peluang naik 2027; PUAB Okt -20% yoy) | Regulator | CM, TF | 20261207-sore-CM-MU-1, 20261207-sore-TF-MU-2, 20261208-pagi-CM-MU-2, 20261208-pagi-TF-MU-1, 20261208-sore-CM-MU-1, 20261209-sore-CM-MU-1, 20261210-pagi-CM-MU-1, 20261210-pagi-CM-MU-3 |
+| Bank Indonesia (BI-Rate 6%, peluang naik 2027; PUAB Okt -20% yoy; PII Q3; QRIS cross border) | Regulator | CM, TF | 20261207-sore-CM-MU-1, 20261207-sore-TF-MU-2, 20261208-pagi-CM-MU-2, 20261208-pagi-TF-MU-1, 20261208-sore-CM-MU-1, 20261209-sore-CM-MU-1, 20261210-pagi-CM-MU-1, 20261210-pagi-CM-MU-3, 20261210-sore-CM-CU-1, 20261210-sore-CM-MU-1, 20261210-sore-TF-MU-1 |
 | BTN (KUR/KPP perumahan, KPR, bank DHE, award transformasi digital) | Internal | SCF, TF, CM | 20261207-sore-SCF-CU-1, 20261208-pagi-SCF-CI-1, 20261208-pagi-SCF-CU-1, 20261208-pagi-TF-MU-1, 20261209-pagi-CM-CI-1, 20261209-pagi-SCF-MU-1, 20261209-sore-SCF-MU-1, 20261210-pagi-CM-MU-2 |
 | Kemendagri / Pemda (3 Juta Rumah) | Pemerintah | SCF | 20261207-sore-SCF-MU-1 |
 | Kemenko IPK / Kementerian PKP (usul tambah kuota KPP Jateng) | Pemerintah | SCF | 20261207-sore-SCF-MU-2, 20261209-pagi-SCF-MU-1 |
@@ -13,7 +13,7 @@
 | BRI (KPP Rp14,3 T, komit KPP Jateng Rp600 M, Qlola) | Kompetitor | SCF, TF | 20261208-pagi-SCF-CI-1, 20261208-pagi-TF-CI-1, 20261209-pagi-SCF-MU-1 |
 | BNI (L/C +149% yoy, remitansi ~Rp215 M, PKS cash management BP Tapera) | Kompetitor | TF, CM | 20261208-pagi-TF-CI-1, 20261208-sore-CM-CI-2, 20261210-pagi-CM-CI-1 |
 | Bank Mandiri (L/C Rp31,4 T, Kopra, giro +23% yoy Nov; riset makro; deposito khusus 5,75–6,50%) | Kompetitor | TF, CM | 20261208-pagi-TF-CI-1, 20261208-sore-CM-CI-1, 20261209-sore-CM-MU-1, 20261210-pagi-CM-MU-2 |
-| BCA (L/C Rp14,2 T) | Kompetitor | TF | 20261208-pagi-TF-CI-1 |
+| BCA (L/C Rp14,2 T; >730 ribu EDC) | Kompetitor | TF, CM | 20261208-pagi-TF-CI-1, 20261210-sore-CM-CU-1 |
 | Danamon (dana transaksional, LDR 100%) | Kompetitor | CM | 20261208-pagi-CM-MU-1 |
 | 11 bank asing penampung DHE (Citi, StanChart, HSBC, MUFG, JPM, DB, BoC, OCBC NISP, SMBC Indonesia, ICBC, CCB) | Kompetitor | TF | 20261208-pagi-TF-MU-1 |
 | Deutsche Bank | Bank asing | CM, TF | 20261208-pagi-CM-CI-1, 20261208-pagi-TF-MU-1 |
@@ -29,6 +29,6 @@
 | FCA / Bank of England (tokenisasi) | Regulator global | CM | 20261209-pagi-CM-PI-1 |
 | Standard Chartered (gangguan layanan digital Asia, Des 2026) | Bank asing / penampung DHE | CM | 20261209-sore-CM-CU-1 |
 | Kemenkeu / DJBC (PMK 81/2026 pengeluaran barang impor) | Regulator | TF | 20261209-sore-TF-MU-1 |
-| BP Tapera (FLPP; mitra cash management BNI) | Institusi perumahan / nasabah potensial | CM | 20261210-pagi-CM-CI-1 |
+| BP Tapera (FLPP 218.295 unit per 30 Nov; akad massal Jatim 17 Des, Bekasi 31 Des; mitra cash management BNI) | Institusi perumahan / nasabah potensial | CM, SCF | 20261210-pagi-CM-CI-1, 20261210-sore-SCF-MU-1 |
 | The Fed (FFR 4,00–4,25%, sinyal +50 bps 2027) | Bank sentral global | CM | 20261210-pagi-CM-MU-1 |
 | LPS (persaingan DPK Himbara) | Regulator | CM | 20261210-pagi-CM-MU-2 |

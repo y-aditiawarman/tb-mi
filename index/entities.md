@@ -3,8 +3,8 @@
 | Entitas | Tipe | Produk | Temuan terkait |
 |---|---|---|---|
 | Pemerintah RI / Himbara (DHE SDA; revisi PP 21/2026 target terbit pekan 7 Des) | Regulasi | TF | 20261207-sore-TF-MU-1, 20261208-pagi-TF-MU-1, 20261209-pagi-TF-MU-1 |
-| Bank Indonesia (BI-Rate 6%, peluang naik 2027; PUAB Okt -20% yoy; PII Q3; QRIS cross border) | Regulator | CM, TF | 20261207-sore-CM-MU-1, 20261207-sore-TF-MU-2, 20261208-pagi-CM-MU-2, 20261208-pagi-TF-MU-1, 20261208-sore-CM-MU-1, 20261209-sore-CM-MU-1, 20261210-pagi-CM-MU-1, 20261210-pagi-CM-MU-3, 20261210-sore-CM-CU-1, 20261210-sore-CM-MU-1, 20261210-sore-TF-MU-1, 20261211-pagi-CM-CI-1, 20261211-pagi-CM-MU-1 |
-| BTN (KUR/KPP perumahan, KPR, bank DHE, award transformasi digital; giro corporate banking +24,53% via Bale Korpora) | Internal | SCF, TF, CM | 20261207-sore-SCF-CU-1, 20261208-pagi-SCF-CI-1, 20261208-pagi-SCF-CU-1, 20261208-pagi-TF-MU-1, 20261209-pagi-CM-CI-1, 20261209-pagi-SCF-MU-1, 20261209-sore-SCF-MU-1, 20261210-pagi-CM-MU-2, 20261211-pagi-CM-CI-1 |
+| Bank Indonesia (BI-Rate 6%, peluang naik 2027; PUAB Okt -20% yoy; PII Q3; QRIS cross border; LCT US$55,72 M Okt, kliring RMB 12 Nov) | Regulator | CM, TF | 20261207-sore-CM-MU-1, 20261207-sore-TF-MU-2, 20261208-pagi-CM-MU-2, 20261208-pagi-TF-MU-1, 20261208-sore-CM-MU-1, 20261209-sore-CM-MU-1, 20261210-pagi-CM-MU-1, 20261210-pagi-CM-MU-3, 20261210-sore-CM-CU-1, 20261210-sore-CM-MU-1, 20261210-sore-TF-MU-1, 20261211-pagi-CM-CI-1, 20261211-pagi-CM-MU-1, 20261211-sore-CM-MU-1, 20261211-sore-TF-MU-1 |
+| BTN (KUR/KPP perumahan, KPR, bank DHE, award transformasi digital; giro corporate banking +24,53% via Bale Korpora; 1 dari 6 bank jaminan bank elektronik skema lintas tahun) | Internal | SCF, TF, CM, BG | 20261207-sore-SCF-CU-1, 20261208-pagi-SCF-CI-1, 20261208-pagi-SCF-CU-1, 20261208-pagi-TF-MU-1, 20261209-pagi-CM-CI-1, 20261209-pagi-SCF-MU-1, 20261209-sore-SCF-MU-1, 20261210-pagi-CM-MU-2, 20261211-pagi-CM-CI-1, 20261211-sore-BG-MU-1 |
 | Kemendagri / Pemda (3 Juta Rumah) | Pemerintah | SCF | 20261207-sore-SCF-MU-1 |
 | Kemenko IPK / Kementerian PKP (usul tambah kuota KPP Jateng) | Pemerintah | SCF | 20261207-sore-SCF-MU-2, 20261209-pagi-SCF-MU-1 |
 | Jamkrindo (holding penjaminan; ambil alih penjaminan Askrindo sebelum 2027) | Pesaing BG (surety) | BG | 20261207-sore-BG-CI-1, 20261209-sore-BG-CI-1 |
@@ -33,5 +33,7 @@
 | The Fed (FFR 4,00–4,25%, sinyal +50 bps 2027; CPI AS Nov 3,7%, DXY 105,66) | Bank sentral global | CM | 20261210-pagi-CM-MU-1, 20261211-pagi-CM-MU-1 |
 | LPS (persaingan DPK Himbara) | Regulator | CM | 20261210-pagi-CM-MU-2 |
 | Maybank Indonesia (giro Rp54,13 T Okt, +25,18% yoy) | Kompetitor | CM | 20261211-pagi-CM-CI-1 |
-| KB Bank (KBStarbiz; giro -3,88% yoy, perkuat cash management) | Kompetitor | CM | 20261211-pagi-CM-CI-1 |
+| KB Bank (KBStarbiz; giro -3,88% yoy, perkuat cash management; incar giro BUMN/institusi) | Kompetitor | CM | 20261211-pagi-CM-CI-1, 20261211-sore-CM-CI-1 |
 | I-EU CEPA / Kemendag (target berlaku 1 Jan 2027) | Regulasi dagang | TF | 20261211-pagi-TF-MU-1 |
+| Kemenkeu / DJPb (PMK pengganti RPATA: jaminan bank elektronik + blokir dana; 6 bank: BRI, Mandiri, BNI, BTN, BSI, BSN) | Regulator | BG, CM | 20261211-sore-BG-MU-1 |
+| Hyundai Mobis / Hana Bank / K-SURE (jaminan pemasok 300 miliar won) | Benchmark Asia | SCF | 20261211-sore-SCF-PI-1 |

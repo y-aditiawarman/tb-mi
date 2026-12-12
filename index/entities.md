@@ -34,6 +34,8 @@
 | LPS (persaingan DPK Himbara) | Regulator | CM | 20261210-pagi-CM-MU-2 |
 | Maybank Indonesia (giro Rp54,13 T Okt, +25,18% yoy) | Kompetitor | CM | 20261211-pagi-CM-CI-1 |
 | KB Bank (KBStarbiz; giro -3,88% yoy, perkuat cash management; incar giro BUMN/institusi) | Kompetitor | CM | 20261211-pagi-CM-CI-1, 20261211-sore-CM-CI-1 |
-| I-EU CEPA / Kemendag (target berlaku 1 Jan 2027) | Regulasi dagang | TF | 20261211-pagi-TF-MU-1 |
+| I-EU CEPA / Kemendag (target berlaku 1 Jan 2027; ratifikasi via Perpres disepakati 9 Des; ICA-CEPA berlaku 1 Des) | Regulasi dagang | TF | 20261211-pagi-TF-MU-1, 20261212-pagi-TF-MU-2 |
 | Kemenkeu / DJPb (PMK pengganti RPATA: jaminan bank elektronik + blokir dana; 6 bank: BRI, Mandiri, BNI, BTN, BSI, BSN) | Regulator | BG, CM | 20261211-sore-BG-MU-1 |
 | Hyundai Mobis / Hana Bank / K-SURE (jaminan pemasok 300 miliar won) | Benchmark Asia | SCF | 20261211-sore-SCF-PI-1 |
+| Pasar modal / IHSG (jual bersih asing Rp2,85 T 11 Des) | Makro | CM | 20261212-pagi-CM-MU-1 |
+| Harga minyak Brent (US$84,49, terendah sejak Agustus) | Makro global | TF | 20261212-pagi-TF-MU-1 |

@@ -22,7 +22,7 @@
 | Fintech lending / pindar (TWP90 5,93%) | Pesaing SCF | SCF | 20261208-sore-SCF-MU-1 |
 | VIFC Da Nang (SCF hub) | Benchmark Asia | SCF | 20261208-sore-SCF-PI-1 |
 | OJK (statistik perbankan & syariah Okt 2026; POJK tokenisasi RWA target Des 2026, aturan stablecoin disiapkan) | Regulator | CM | 20261209-pagi-CM-MU-1, 20261209-sore-CM-MU-2, 20261212-sore-CM-PI-1 |
-| Kemenko Perekonomian / Danantara Sumberdaya Indonesia (DSI) / LNSW (ISRM rapor eksportir-importir mulai 1 Jan 2027) | Pemerintah | TF | 20261209-pagi-TF-MU-1, 20261213-sore-TF-MU-1 |
+| Kemenko Perekonomian / Danantara Sumberdaya Indonesia (DSI) / LNSW (ISRM rapor eksportir-importir mulai 1 Jan 2027) | Pemerintah | TF | 20261209-pagi-TF-MU-1, 20261213-sore-TF-MU-1, 20261214-sore-TF-MU-1 |
 | WIKA Gedung (WEGE) / BUMN Karya | Nasabah potensial BG | BG | 20261209-pagi-BG-CU-1 |
 | VIB Vietnam (L/C UPAS) | Benchmark Asia | TF | 20261209-pagi-TF-CI-1 |
 | ASEAN–China FTA 3.0 | Regulasi regional | TF | 20261209-pagi-TF-PI-1 |
@@ -51,3 +51,7 @@
 | Asippindo (rasio klaim penjaminan 91,69% Q3 2026) | Asosiasi penjaminan | BG | 20261214-pagi-BG-MU-2 |
 | LPPI (proyeksi likuiditas valas dan LDR 2027) | Riset perbankan | CM | 20261214-pagi-CM-MU-3 |
 | Bank of Japan (Tankan Q4 manufaktur besar 27) | Bank sentral Asia | TF | 20261214-pagi-TF-MU-1 |
+| Kemenkeu / DJPb (penempatan SAL di bank: sisa Rp200 T, berlanjut 2027) | Regulator | CM | 20261214-sore-CM-MU-1 |
+| Kemenkeu (APBN KiTa: defisit Nov Rp464,7 T, sisa belanja Desember ~Rp600 T; yield SBN 10th 8,03%) | Regulator | CM | 20261214-sore-CM-MU-2, 20261214-sore-CM-MU-3 |
+| Elnusa (grup Pertamina) / Bank Mega (perdamaian sengketa deposito Rp111 M) | Korporasi BUMN / Bank | CM | 20261214-sore-CM-CU-1 |
+| Amar Bank / Indorent (Indomobil Multi Jasa) (green financing Rp500 M armada EV) | Kompetitor / Korporasi | SCF | 20261214-sore-SCF-CI-1 |

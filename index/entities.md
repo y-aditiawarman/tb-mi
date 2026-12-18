@@ -7,7 +7,7 @@
 | BTN (KUR/KPP perumahan, KPR, bank DHE, award transformasi digital; giro corporate banking +24,53% via Bale Korpora; Nov 2026: kredit Rp440,9 T +14,1%, fee Rp4,6 T +23,5%; 1 dari 6 bank jaminan bank elektronik skema lintas tahun) | Internal | SCF, TF, CM, BG | 20261207-sore-SCF-CU-1, 20261208-pagi-SCF-CI-1, 20261208-pagi-SCF-CU-1, 20261208-pagi-TF-MU-1, 20261209-pagi-CM-CI-1, 20261209-pagi-SCF-MU-1, 20261209-sore-SCF-MU-1, 20261210-pagi-CM-MU-2, 20261211-pagi-CM-CI-1, 20261211-sore-BG-MU-1, 20261217-sore-CM-MU-2 |
 | Kemendagri / Pemda (3 Juta Rumah) | Pemerintah | SCF | 20261207-sore-SCF-MU-1 |
 | Kemenko IPK / Kementerian PKP (usul tambah kuota KPP Jateng) | Pemerintah | SCF | 20261207-sore-SCF-MU-2, 20261209-pagi-SCF-MU-1 |
-| Jamkrindo (holding penjaminan; ambil alih penjaminan Askrindo sebelum 2027) | Pesaing BG (surety) | BG | 20261207-sore-BG-CI-1, 20261209-sore-BG-CI-1, 20261214-pagi-BG-MU-1, 20261214-pagi-BG-MU-2 |
+| Jamkrindo (holding penjaminan; ambil alih penjaminan Askrindo sebelum 2027) | Pesaing BG (surety) | BG | 20261207-sore-BG-CI-1, 20261209-sore-BG-CI-1, 20261214-pagi-BG-MU-1, 20261214-pagi-BG-MU-2, 20261218-sore-BG-CI-1 |
 | HSBC (HSBCnio; survei dagang 26 pasar Des 2026) | Bank asing | CM, TF | 20261207-sore-CM-PI-1, 20261213-pagi-TF-CU-1 |
 | DBS (Token Services, Kinexys; survei treasury "The Great Rewiring" Des 2026) | Bank asing | CM | 20261207-sore-CM-CI-1, 20261213-sore-CM-CU-1, 20261214-pagi-CM-CI-1 |
 | BRI (KPP Rp14,3 T, komit KPP Jateng Rp600 M, Qlola; tawarkan QLola ke Pemkab Tanggamus, non-eksklusif) | Kompetitor | SCF, TF, CM | 20261208-pagi-SCF-CI-1, 20261208-pagi-TF-CI-1, 20261209-pagi-SCF-MU-1, 20261215-pagi-CM-CI-1 |
@@ -22,7 +22,7 @@
 | Fintech lending / pindar (TWP90 5,93%) | Pesaing SCF | SCF | 20261208-sore-SCF-MU-1 |
 | VIFC Da Nang (SCF hub) | Benchmark Asia | SCF | 20261208-sore-SCF-PI-1 |
 | OJK (statistik perbankan & syariah Okt 2026; POJK tokenisasi RWA target Des 2026, aturan stablecoin disiapkan; kredit Okt: swasta 16,89% vs BUMN 14,78%) | Regulator | CM, SCF | 20261209-pagi-CM-MU-1, 20261209-sore-CM-MU-2, 20261212-sore-CM-PI-1, 20261215-pagi-SCF-CI-1 |
-| Kemenko Perekonomian / Danantara Sumberdaya Indonesia (DSI) / LNSW (ISRM rapor eksportir-importir mulai 1 Jan 2027) | Pemerintah | TF | 20261209-pagi-TF-MU-1, 20261213-sore-TF-MU-1, 20261214-sore-TF-MU-1 |
+| Kemenko Perekonomian / Danantara Sumberdaya Indonesia (DSI) / LNSW (ISRM rapor eksportir-importir mulai 1 Jan 2027) | Pemerintah | TF | 20261209-pagi-TF-MU-1, 20261213-sore-TF-MU-1, 20261214-sore-TF-MU-1, 20261218-sore-TF-MU-1 |
 | WIKA Gedung (WEGE) / BUMN Karya | Nasabah potensial BG | BG | 20261209-pagi-BG-CU-1 |
 | VIB Vietnam (L/C UPAS) | Benchmark Asia | TF | 20261209-pagi-TF-CI-1 |
 | ASEAN–China FTA 3.0 | Regulasi regional | TF | 20261209-pagi-TF-PI-1 |
@@ -38,7 +38,7 @@
 | Kemenkeu / DJPb (PMK 87/2026 berlaku 11 Des, pengganti PMK 84/2025: bank garansi bank BUMN/anak usaha + blokir dana untuk pekerjaan lintas tahun; 6 bank: BRI, Mandiri, BNI, BTN, BSI, BSN) | Regulator | BG, CM | 20261211-sore-BG-MU-1, 20261215-sore-BG-MU-1 |
 | Hyundai Mobis / Hana Bank / K-SURE (jaminan pemasok 300 miliar won) | Benchmark Asia | SCF | 20261211-sore-SCF-PI-1 |
 | Pasar modal / IHSG (jual bersih asing Rp2,85 T 11 Des) | Makro | CM | 20261212-pagi-CM-MU-1 |
-| Harga minyak Brent (US$84,49, terendah sejak Agustus) | Makro global | TF | 20261212-pagi-TF-MU-1 |
+| Harga minyak Brent (US$89,08 per 18 Des, +5,5% sepekan; sebelumnya US$84,49 terendah sejak Agustus) / Iran–Selat Hormuz | Makro global | TF | 20261212-pagi-TF-MU-1, 20261218-sore-TF-MU-2 |
 | FDIC (aturan final stablecoin GENIUS Act, berlaku 18 Jan 2027; aturan modal asuransi kredit 2028) | Regulator global | CM, TF | 20261212-sore-CM-PI-2, 20261213-pagi-TF-PI-1 |
 | Mirae Asset Sekuritas (proyeksi rupiah Rp19.500 akhir 2027; risiko MSCI, Fitch) | Riset makro | TF, CM | 20261212-sore-TF-MU-1 |
 | Permata Bank / perbankan nasional (giro +12% Okt, kredit korporasi +21,04%; deposito 6–12 bln 4–4,75% vs pasar 5–6,25%; NIM industri Okt 4,28%) | Makro perbankan | CM | 20261212-sore-CM-MU-1, 20261215-sore-CM-CI-1, 20261215-sore-CM-MU-2 |
@@ -50,7 +50,7 @@
 | BRINS / Jasaraharja Putera / Jasindo (konsolidasi asuransi umum BUMN berlaku 1 Jan 2027; suretyship bisa menyusut) | Pesaing BG (surety) | BG | 20261214-pagi-BG-MU-1 |
 | Asippindo (rasio klaim penjaminan 91,69% Q3 2026) | Asosiasi penjaminan | BG | 20261214-pagi-BG-MU-2 |
 | LPPI (proyeksi likuiditas valas dan LDR 2027) | Riset perbankan | CM | 20261214-pagi-CM-MU-3 |
-| Bank of Japan / Jepang (Tankan Q4 manufaktur besar 27; uji tokenisasi rekening giro bank, pilot 41 bank Jan 2027; ekspor Nov +11,5%, defisit ¥1,22 T) | Bank sentral Asia | TF, CM | 20261214-pagi-TF-MU-1, 20261215-pagi-CM-PI-1, 20261216-pagi-TF-MU-2, 20261218-pagi-CM-MU-2 |
+| Bank of Japan / Jepang (naik ke 1,50% voting 7–2 pada 18 Des, berlaku 21 Des; Tankan Q4 manufaktur besar 27; uji tokenisasi rekening giro bank, pilot 41 bank Jan 2027; ekspor Nov +11,5%, defisit ¥1,22 T) | Bank sentral Asia | TF, CM | 20261214-pagi-TF-MU-1, 20261215-pagi-CM-PI-1, 20261216-pagi-TF-MU-2, 20261218-pagi-CM-MU-2, 20261218-sore-CM-MU-1 |
 | Kemenkeu / DJPb (penempatan SAL di bank: sisa Rp200 T, berlanjut 2027) | Regulator | CM | 20261214-sore-CM-MU-1 |
 | Kemenkeu (APBN KiTa: defisit Nov Rp464,7 T, sisa belanja Desember ~Rp600 T; yield SBN 10th 8,03%) | Regulator | CM | 20261214-sore-CM-MU-2, 20261214-sore-CM-MU-3 |
 | Elnusa (grup Pertamina) / Bank Mega (perdamaian sengketa deposito Rp111 M) | Korporasi BUMN / Bank | CM | 20261214-sore-CM-CU-1 |
@@ -63,3 +63,4 @@
 | Bank Aladin Syariah / Bank Oke Indonesia (bankir: perebutan DPK makin sengit, NIM tertekan) | Bank KBMI kecil | CM | 20261217-pagi-CM-CI-1 |
 | LPEI / Indonesia Eximbank (siap biayai tekstil, alas kaki, furnitur yang ditolak bank komersial; calon mitra co-financing; PKE Rp34,05 T per Nov; proyeksi ekspor 2027 +4,8% ke US$319,2 M) | Lembaga pembiayaan ekspor | TF | 20261217-sore-TF-CI-1, 20261218-pagi-TF-CI-1, 20261218-pagi-TF-MU-1 |
 | ECB / BoE / Bangko Sentral Pilipinas (17 Des: ECB deposit 2,75%, BoE tahan 4% voting 5–4, BSP 5,75%) | Bank sentral global/Asia | CM | 20261218-pagi-CM-MU-2 |
+| Askrindo / Bank Papua (kontra bank garansi untuk kontraktor proyek daerah, 17 Des 2026) | Pesaing BG (surety) / BPD | BG | 20261218-sore-BG-CI-1 |

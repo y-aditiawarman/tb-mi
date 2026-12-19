@@ -8,7 +8,7 @@
 | Kemendagri / Pemda (3 Juta Rumah) | Pemerintah | SCF | 20261207-sore-SCF-MU-1 |
 | Kemenko IPK / Kementerian PKP (usul tambah kuota KPP Jateng) | Pemerintah | SCF | 20261207-sore-SCF-MU-2, 20261209-pagi-SCF-MU-1 |
 | Jamkrindo (holding penjaminan; ambil alih penjaminan Askrindo sebelum 2027) | Pesaing BG (surety) | BG | 20261207-sore-BG-CI-1, 20261209-sore-BG-CI-1, 20261214-pagi-BG-MU-1, 20261214-pagi-BG-MU-2, 20261218-sore-BG-CI-1 |
-| HSBC (HSBCnio; survei dagang 26 pasar Des 2026) | Bank asing | CM, TF | 20261207-sore-CM-PI-1, 20261213-pagi-TF-CU-1 |
+| HSBC (HSBCnio; survei dagang 26 pasar Des 2026; survei: 66% korporasi ID butuh modal kerja lebih besar, 55% terbebani kurs) | Bank asing | CM, TF | 20261207-sore-CM-PI-1, 20261213-pagi-TF-CU-1, 20261219-pagi-TF-CU-1 |
 | DBS (Token Services, Kinexys; survei treasury "The Great Rewiring" Des 2026) | Bank asing | CM | 20261207-sore-CM-CI-1, 20261213-sore-CM-CU-1, 20261214-pagi-CM-CI-1 |
 | BRI (KPP Rp14,3 T, komit KPP Jateng Rp600 M, Qlola; tawarkan QLola ke Pemkab Tanggamus, non-eksklusif) | Kompetitor | SCF, TF, CM | 20261208-pagi-SCF-CI-1, 20261208-pagi-TF-CI-1, 20261209-pagi-SCF-MU-1, 20261215-pagi-CM-CI-1 |
 | BNI (L/C +149% yoy, remitansi ~Rp215 M, PKS cash management BP Tapera) | Kompetitor | TF, CM | 20261208-pagi-TF-CI-1, 20261208-sore-CM-CI-2, 20261210-pagi-CM-CI-1, 20261214-pagi-BG-CI-1 |
@@ -18,7 +18,7 @@
 | 11 bank asing penampung DHE (Citi, StanChart, HSBC, MUFG, JPM, DB, BoC, OCBC NISP, SMBC Indonesia, ICBC, CCB) | Kompetitor | TF | 20261208-pagi-TF-MU-1 |
 | Deutsche Bank | Bank asing | CM, TF | 20261208-pagi-CM-CI-1, 20261208-pagi-TF-MU-1 |
 | UNCTAD | Lembaga global | TF | 20261208-pagi-TF-MU-2 |
-| SMBC Indonesia (bank DHE, paket valas & pembiayaan ekspor) | Kompetitor | TF | 20261208-pagi-TF-MU-1, 20261208-sore-TF-CI-1 |
+| SMBC Indonesia (bank DHE, paket valas & pembiayaan ekspor; kredit korporasi/komersial +19,1% s.d. Sep, CASA ratio 42%) | Kompetitor | TF, CM | 20261208-pagi-TF-MU-1, 20261208-sore-TF-CI-1, 20261219-pagi-CM-CI-2 |
 | Fintech lending / pindar (TWP90 5,93%) | Pesaing SCF | SCF | 20261208-sore-SCF-MU-1 |
 | VIFC Da Nang (SCF hub) | Benchmark Asia | SCF | 20261208-sore-SCF-PI-1 |
 | OJK (statistik perbankan & syariah Okt 2026; POJK tokenisasi RWA target Des 2026, aturan stablecoin disiapkan; kredit Okt: swasta 16,89% vs BUMN 14,78%) | Regulator | CM, SCF | 20261209-pagi-CM-MU-1, 20261209-sore-CM-MU-2, 20261212-sore-CM-PI-1, 20261215-pagi-SCF-CI-1 |
@@ -30,7 +30,7 @@
 | Standard Chartered (gangguan layanan digital Asia, Des 2026) | Bank asing / penampung DHE | CM | 20261209-sore-CM-CU-1 |
 | Kemenkeu / DJBC (PMK 81/2026 pengeluaran barang impor) | Regulator | TF | 20261209-sore-TF-MU-1 |
 | BP Tapera (FLPP 218.295 unit per 30 Nov; akad massal Jatim 17 Des, Bekasi 31 Des; mitra cash management BNI) | Institusi perumahan / nasabah potensial | CM, SCF | 20261210-pagi-CM-CI-1, 20261210-sore-SCF-MU-1 |
-| The Fed (FFR 4,00–4,25%, sinyal +50 bps 2027; CPI AS Nov 3,7%, DXY 105,66 -> 106,59 tertinggi sejak Mar 2025 (16 Des); bersama FDIC/OCC akui asuransi kredit sebagai penjamin modal mulai 2028) | Bank sentral global | CM, TF | 20261210-pagi-CM-MU-1, 20261211-pagi-CM-MU-1, 20261213-pagi-CM-MU-1, 20261213-pagi-TF-PI-1, 20261217-pagi-CM-MU-1 |
+| The Fed (FFR 4,00–4,25%, sinyal +50 bps 2027; CPI AS Nov 3,7%, DXY 105,66 -> 106,59 tertinggi sejak Mar 2025 (16 Des); bersama FDIC/OCC akui asuransi kredit sebagai penjamin modal mulai 2028; Hammack & Williams: naik lagi 2027; ~86–87% peluang +25 bps Jan) | Bank sentral global | CM, TF | 20261210-pagi-CM-MU-1, 20261211-pagi-CM-MU-1, 20261213-pagi-CM-MU-1, 20261213-pagi-TF-PI-1, 20261217-pagi-CM-MU-1, 20261219-pagi-CM-MU-1 |
 | LPS (persaingan DPK Himbara) | Regulator | CM | 20261210-pagi-CM-MU-2 |
 | Maybank Indonesia (giro Rp54,13 T Okt, +25,18% yoy) | Kompetitor | CM | 20261211-pagi-CM-CI-1 |
 | KB Bank (KBStarbiz; giro -3,88% yoy, perkuat cash management; incar giro BUMN/institusi) | Kompetitor | CM | 20261211-pagi-CM-CI-1, 20261211-sore-CM-CI-1 |
@@ -61,6 +61,7 @@
 | bank bjb / TVRI (MoU & PKS kredit pegawai; peluang giro, CMS, VA, mass payment, treasury) | Kompetitor (BPD) / Institusi | CM | 20261216-pagi-CM-CI-1 |
 | Danantara (mobilisasi dana Rp68,9 T 2026 -> Rp185,4 T kumulatif akhir 2027, proyeksi Danamon) | Investor negara / anchor | SCF, CM | 20261216-pagi-SCF-MU-1, 20261216-pagi-CM-MU-2 |
 | Bank Aladin Syariah / Bank Oke Indonesia (bankir: perebutan DPK makin sengit, NIM tertekan) | Bank KBMI kecil | CM | 20261217-pagi-CM-CI-1 |
-| LPEI / Indonesia Eximbank (siap biayai tekstil, alas kaki, furnitur yang ditolak bank komersial; calon mitra co-financing; PKE Rp34,05 T per Nov; proyeksi ekspor 2027 +4,8% ke US$319,2 M) | Lembaga pembiayaan ekspor | TF | 20261217-sore-TF-CI-1, 20261218-pagi-TF-CI-1, 20261218-pagi-TF-MU-1 |
+| LPEI / Indonesia Eximbank (siap biayai tekstil, alas kaki, furnitur yang ditolak bank komersial; calon mitra co-financing; PKE Rp34,05 T per Nov; proyeksi ekspor 2027 +4,8% ke US$319,2 M; asuransi kredit ekspor Rp9,72 T per Okt, proyeksi Rp10 T 2026) | Lembaga pembiayaan ekspor | TF | 20261217-sore-TF-CI-1, 20261218-pagi-TF-CI-1, 20261218-pagi-TF-MU-1, 20261219-pagi-TF-CI-1 |
 | ECB / BoE / Bangko Sentral Pilipinas (17 Des: ECB deposit 2,75%, BoE tahan 4% voting 5–4, BSP 5,75%) | Bank sentral global/Asia | CM | 20261218-pagi-CM-MU-2 |
 | Askrindo / Bank Papua (kontra bank garansi untuk kontraktor proyek daerah, 17 Des 2026) | Pesaing BG (surety) / BPD | BG | 20261218-sore-BG-CI-1 |
+| Bank Woori Saudara (SDRA; STP kliring USD komersial 99,99%, treasury 99,19% dari JP Morgan) | Kompetitor | CM | 20261219-pagi-CM-CI-1 |

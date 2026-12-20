@@ -12,7 +12,7 @@
 | DBS (Token Services, Kinexys; survei treasury "The Great Rewiring" Des 2026) | Bank asing | CM | 20261207-sore-CM-CI-1, 20261213-sore-CM-CU-1, 20261214-pagi-CM-CI-1, 20261219-sore-CM-CI-1 |
 | BRI (KPP Rp14,3 T, komit KPP Jateng Rp600 M, Qlola; tawarkan QLola ke Pemkab Tanggamus, non-eksklusif) | Kompetitor | SCF, TF, CM | 20261208-pagi-SCF-CI-1, 20261208-pagi-TF-CI-1, 20261209-pagi-SCF-MU-1, 20261215-pagi-CM-CI-1 |
 | BNI (L/C +149% yoy, remitansi ~Rp215 M, PKS cash management BP Tapera; komitmen L/C Sep 2026 Rp20,43 T +84,5% ytd; Des 2026: Auto Collection SNAP + ICM + SCF di ekosistem Pelindo) | Kompetitor | TF, CM, SCF | 20261208-pagi-TF-CI-1, 20261208-sore-CM-CI-2, 20261210-pagi-CM-CI-1, 20261214-pagi-BG-CI-1, 20261220-pagi-CM-CI-1, 20261220-pagi-TF-CI-1 |
-| Bank Mandiri (L/C Rp31,4 T; komitmen L/C Sep 2026 Rp24,40 T, Kopra, giro +23% yoy Nov; riset makro; deposito khusus 5,75–6,50%) | Kompetitor | TF, CM | 20261208-pagi-TF-CI-1, 20261208-sore-CM-CI-1, 20261209-sore-CM-MU-1, 20261210-pagi-CM-MU-2, 20261213-sore-SCF-MU-1, 20261220-pagi-TF-CI-1 |
+| Bank Mandiri (L/C Rp31,4 T; komitmen L/C Sep 2026 Rp24,40 T, Kopra, giro +23% yoy Nov; riset makro; deposito khusus 5,75–6,50%; rating ESG MSCI AAA Des 2026) | Kompetitor | TF, CM | 20261208-pagi-TF-CI-1, 20261208-sore-CM-CI-1, 20261209-sore-CM-MU-1, 20261210-pagi-CM-MU-2, 20261213-sore-SCF-MU-1, 20261220-pagi-TF-CI-1, 20261220-sore-CM-CI-1 |
 | BCA (L/C Rp14,2 T; Santoso Liem: likuiditas mulai ketat pasca BI-Rate 6,25%) | Kompetitor | TF, CM | 20261208-pagi-TF-CI-1, 20261210-sore-CM-CU-1, 20261217-pagi-CM-CI-1 |
 | Danamon (dana transaksional, LDR 100%; Outlook 2027: kredit 10%, DPK 9%, BI-Rate 6,75%, PDB 5,26%) | Kompetitor | CM, SCF | 20261208-pagi-CM-MU-1, 20261214-pagi-CM-MU-1, 20261216-pagi-CM-MU-1, 20261216-pagi-SCF-MU-1 |
 | 11 bank asing penampung DHE (Citi, StanChart, HSBC, MUFG, JPM, DB, BoC, OCBC NISP, SMBC Indonesia, ICBC, CCB) | Kompetitor | TF | 20261208-pagi-TF-MU-1 |
@@ -38,9 +38,9 @@
 | Kemenkeu / DJPb (PMK 87/2026 berlaku 11 Des, pengganti PMK 84/2025: bank garansi bank BUMN/anak usaha + blokir dana untuk pekerjaan lintas tahun; 6 bank: BRI, Mandiri, BNI, BTN, BSI, BSN) | Regulator | BG, CM | 20261211-sore-BG-MU-1, 20261215-sore-BG-MU-1 |
 | Hyundai Mobis / Hana Bank / K-SURE (jaminan pemasok 300 miliar won) | Benchmark Asia | SCF | 20261211-sore-SCF-PI-1 |
 | Pasar modal / IHSG (jual bersih asing Rp2,85 T 11 Des) | Makro | CM | 20261212-pagi-CM-MU-1 |
-| Harga minyak Brent (~US$90 per 19 Des, ~+6% sepekan; US$89,08 per 18 Des; sebelumnya US$84,49 terendah sejak Agustus) / Iran–Selat Hormuz (premi asuransi perang tanker ~7% nilai kapal) | Makro global | TF | 20261212-pagi-TF-MU-1, 20261218-sore-TF-MU-2, 20261219-sore-TF-MU-2 |
+| Harga minyak Brent (~US$90 per 19 Des, ~+6% sepekan; US$89,08 per 18 Des; sebelumnya US$84,49 terendah sejak Agustus) / Iran–Selat Hormuz (premi asuransi perang tanker ~7% nilai kapal; 20 Des: AS klaim arus energi pulih ~80%, Iran ancam awasi transfer antarkapal) | Makro global | TF | 20261212-pagi-TF-MU-1, 20261218-sore-TF-MU-2, 20261219-sore-TF-MU-2, 20261220-sore-TF-MU-1 |
 | FDIC (aturan final stablecoin GENIUS Act, berlaku 18 Jan 2027; aturan modal asuransi kredit 2028) | Regulator global | CM, TF | 20261212-sore-CM-PI-2, 20261213-pagi-TF-PI-1 |
-| Mirae Asset Sekuritas (proyeksi rupiah Rp19.500 akhir 2027; risiko MSCI, Fitch) | Riset makro | TF, CM | 20261212-sore-TF-MU-1 |
+| Mirae Asset Sekuritas (proyeksi rupiah Rp19.500 akhir 2027; risiko MSCI, Fitch) | Riset makro | TF, CM | 20261212-sore-TF-MU-1, 20261220-sore-CM-MU-1 |
 | Permata Bank / perbankan nasional (giro +12% Okt, kredit korporasi +21,04%; deposito 6–12 bln 4–4,75% vs pasar 5–6,25%; NIM industri Okt 4,28%) | Makro perbankan | CM | 20261212-sore-CM-MU-1, 20261215-sore-CM-CI-1, 20261215-sore-CM-MU-2 |
 | OECD (proyeksi global 2026 3,2%, inflasi G20 3,9%) | Lembaga global | TF | 20261213-pagi-TF-MU-1 |
 | CIMB Niaga (OCTO Biz; valas & derivatif US$91,47 M 2025; undisbursed loan Rp115,8 T) | Kompetitor | CM, SCF | 20261213-sore-CM-CI-1, 20261213-sore-SCF-MU-1, 20261214-pagi-SCF-CI-1 |
@@ -68,3 +68,5 @@
 | Bank Mizuho Indonesia (kredit modal kerja US$100 juta ke Medco, Des 2026) | Bank asing | CM | 20261219-sore-CM-CI-1 |
 | Kemenhub / asosiasi logistik (APKB, APJP, APRISINDO, APTRINDO): pembatasan truk Nataru 18 Des 2026–5 Jan 2027 | Pemerintah / industri | TF, SCF | 20261219-sore-TF-MU-1 |
 | Pelindo (anchor BUMN pelabuhan; mitra Auto Collection SNAP, ICM, SCF dengan BNI, Des 2026) | BUMN / anchor potensial | CM, SCF | 20261220-pagi-CM-CI-1 |
+| Samuel Sekuritas / KISI (proyeksi rupiah: Rp18.500 akhir 2026, potensi Rp19.500 pada 2027 bila BI +100 bps; KISI Rp18.300–18.900 H1 2027) | Riset makro | CM, TF | 20261220-sore-CM-MU-1 |
+| Pefindo (proyeksi obligasi korporasi ~Rp170 T pada 2027, mayoritas refinancing) | Lembaga pemeringkat | CM | 20261220-sore-CM-CU-1 |

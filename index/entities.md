@@ -67,3 +67,4 @@
 | Bank Woori Saudara (SDRA; STP kliring USD komersial 99,99%, treasury 99,19% dari JP Morgan) | Kompetitor | CM | 20261219-pagi-CM-CI-1 |
 | Bank Mizuho Indonesia (kredit modal kerja US$100 juta ke Medco, Des 2026) | Bank asing | CM | 20261219-sore-CM-CI-1 |
 | Kemenhub / asosiasi logistik (APKB, APJP, APRISINDO, APTRINDO): pembatasan truk Nataru 18 Des 2026–5 Jan 2027 | Pemerintah / industri | TF, SCF | 20261219-sore-TF-MU-1 |
+| Pelindo (anchor BUMN pelabuhan; mitra Auto Collection SNAP, ICM, SCF dengan BNI, Des 2026) | BUMN / anchor potensial | CM, SCF | 20261220-pagi-CM-CI-1 |

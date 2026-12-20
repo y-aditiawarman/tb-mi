@@ -8,11 +8,11 @@
 | Kemendagri / Pemda (3 Juta Rumah) | Pemerintah | SCF | 20261207-sore-SCF-MU-1 |
 | Kemenko IPK / Kementerian PKP (usul tambah kuota KPP Jateng) | Pemerintah | SCF | 20261207-sore-SCF-MU-2, 20261209-pagi-SCF-MU-1 |
 | Jamkrindo (holding penjaminan; ambil alih penjaminan Askrindo sebelum 2027) | Pesaing BG (surety) | BG | 20261207-sore-BG-CI-1, 20261209-sore-BG-CI-1, 20261214-pagi-BG-MU-1, 20261214-pagi-BG-MU-2, 20261218-sore-BG-CI-1 |
-| HSBC (HSBCnio; survei dagang 26 pasar Des 2026; survei: 66% korporasi ID butuh modal kerja lebih besar, 55% terbebani kurs) | Bank asing | CM, TF | 20261207-sore-CM-PI-1, 20261213-pagi-TF-CU-1, 20261219-pagi-TF-CU-1 |
+| HSBC (HSBCnio; survei dagang 26 pasar Des 2026; survei: 66% korporasi ID butuh modal kerja lebih besar, 55% terbebani kurs) | Bank asing | CM, TF | 20261207-sore-CM-PI-1, 20261213-pagi-TF-CU-1, 20261219-pagi-TF-CU-1, 20261220-pagi-TF-CU-1 |
 | DBS (Token Services, Kinexys; survei treasury "The Great Rewiring" Des 2026) | Bank asing | CM | 20261207-sore-CM-CI-1, 20261213-sore-CM-CU-1, 20261214-pagi-CM-CI-1, 20261219-sore-CM-CI-1 |
 | BRI (KPP Rp14,3 T, komit KPP Jateng Rp600 M, Qlola; tawarkan QLola ke Pemkab Tanggamus, non-eksklusif) | Kompetitor | SCF, TF, CM | 20261208-pagi-SCF-CI-1, 20261208-pagi-TF-CI-1, 20261209-pagi-SCF-MU-1, 20261215-pagi-CM-CI-1 |
-| BNI (L/C +149% yoy, remitansi ~Rp215 M, PKS cash management BP Tapera) | Kompetitor | TF, CM | 20261208-pagi-TF-CI-1, 20261208-sore-CM-CI-2, 20261210-pagi-CM-CI-1, 20261214-pagi-BG-CI-1 |
-| Bank Mandiri (L/C Rp31,4 T, Kopra, giro +23% yoy Nov; riset makro; deposito khusus 5,75–6,50%) | Kompetitor | TF, CM | 20261208-pagi-TF-CI-1, 20261208-sore-CM-CI-1, 20261209-sore-CM-MU-1, 20261210-pagi-CM-MU-2, 20261213-sore-SCF-MU-1 |
+| BNI (L/C +149% yoy, remitansi ~Rp215 M, PKS cash management BP Tapera; komitmen L/C Sep 2026 Rp20,43 T +84,5% ytd; Des 2026: Auto Collection SNAP + ICM + SCF di ekosistem Pelindo) | Kompetitor | TF, CM, SCF | 20261208-pagi-TF-CI-1, 20261208-sore-CM-CI-2, 20261210-pagi-CM-CI-1, 20261214-pagi-BG-CI-1, 20261220-pagi-CM-CI-1, 20261220-pagi-TF-CI-1 |
+| Bank Mandiri (L/C Rp31,4 T; komitmen L/C Sep 2026 Rp24,40 T, Kopra, giro +23% yoy Nov; riset makro; deposito khusus 5,75–6,50%) | Kompetitor | TF, CM | 20261208-pagi-TF-CI-1, 20261208-sore-CM-CI-1, 20261209-sore-CM-MU-1, 20261210-pagi-CM-MU-2, 20261213-sore-SCF-MU-1, 20261220-pagi-TF-CI-1 |
 | BCA (L/C Rp14,2 T; Santoso Liem: likuiditas mulai ketat pasca BI-Rate 6,25%) | Kompetitor | TF, CM | 20261208-pagi-TF-CI-1, 20261210-sore-CM-CU-1, 20261217-pagi-CM-CI-1 |
 | Danamon (dana transaksional, LDR 100%; Outlook 2027: kredit 10%, DPK 9%, BI-Rate 6,75%, PDB 5,26%) | Kompetitor | CM, SCF | 20261208-pagi-CM-MU-1, 20261214-pagi-CM-MU-1, 20261216-pagi-CM-MU-1, 20261216-pagi-SCF-MU-1 |
 | 11 bank asing penampung DHE (Citi, StanChart, HSBC, MUFG, JPM, DB, BoC, OCBC NISP, SMBC Indonesia, ICBC, CCB) | Kompetitor | TF | 20261208-pagi-TF-MU-1 |

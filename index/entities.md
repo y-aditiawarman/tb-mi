@@ -38,7 +38,7 @@
 | Kemenkeu / DJPb (PMK 87/2026 berlaku 11 Des, pengganti PMK 84/2025: bank garansi bank BUMN/anak usaha + blokir dana untuk pekerjaan lintas tahun; 6 bank: BRI, Mandiri, BNI, BTN, BSI, BSN) | Regulator | BG, CM | 20261211-sore-BG-MU-1, 20261215-sore-BG-MU-1 |
 | Hyundai Mobis / Hana Bank / K-SURE (jaminan pemasok 300 miliar won) | Benchmark Asia | SCF | 20261211-sore-SCF-PI-1 |
 | Pasar modal / IHSG (jual bersih asing Rp2,85 T 11 Des) | Makro | CM | 20261212-pagi-CM-MU-1 |
-| Harga minyak Brent (~US$90 per 19 Des, ~+6% sepekan; US$89,08 per 18 Des; sebelumnya US$84,49 terendah sejak Agustus) / Iran–Selat Hormuz (premi asuransi perang tanker ~7% nilai kapal; 20 Des: AS klaim arus energi pulih ~80%, Iran ancam awasi transfer antarkapal) | Makro global | TF | 20261212-pagi-TF-MU-1, 20261218-sore-TF-MU-2, 20261219-sore-TF-MU-2, 20261220-sore-TF-MU-1 |
+| Harga minyak Brent (~US$90 per 19 Des, ~+6% sepekan; US$89,08 per 18 Des; sebelumnya US$84,49 terendah sejak Agustus) / Iran–Selat Hormuz (premi asuransi perang tanker ~7% nilai kapal; 20 Des: AS klaim arus energi pulih ~80%, Iran ancam awasi transfer antarkapal; 20 Des malam: dua tanker kena ranjau, IRGC ancam kapal "tidak patuh") | Makro global | TF | 20261212-pagi-TF-MU-1, 20261218-sore-TF-MU-2, 20261219-sore-TF-MU-2, 20261220-sore-TF-MU-1, 20261221-pagi-TF-MU-1 |
 | FDIC (aturan final stablecoin GENIUS Act, berlaku 18 Jan 2027; aturan modal asuransi kredit 2028) | Regulator global | CM, TF | 20261212-sore-CM-PI-2, 20261213-pagi-TF-PI-1 |
 | Mirae Asset Sekuritas (proyeksi rupiah Rp19.500 akhir 2027; risiko MSCI, Fitch) | Riset makro | TF, CM | 20261212-sore-TF-MU-1, 20261220-sore-CM-MU-1 |
 | Permata Bank / perbankan nasional (giro +12% Okt, kredit korporasi +21,04%; deposito 6–12 bln 4–4,75% vs pasar 5–6,25%; NIM industri Okt 4,28%) | Makro perbankan | CM | 20261212-sore-CM-MU-1, 20261215-sore-CM-CI-1, 20261215-sore-CM-MU-2 |
@@ -70,3 +70,4 @@
 | Pelindo (anchor BUMN pelabuhan; mitra Auto Collection SNAP, ICM, SCF dengan BNI, Des 2026) | BUMN / anchor potensial | CM, SCF | 20261220-pagi-CM-CI-1 |
 | Samuel Sekuritas / KISI (proyeksi rupiah: Rp18.500 akhir 2026, potensi Rp19.500 pada 2027 bila BI +100 bps; KISI Rp18.300–18.900 H1 2027) | Riset makro | CM, TF | 20261220-sore-CM-MU-1 |
 | Pefindo (proyeksi obligasi korporasi ~Rp170 T pada 2027, mayoritas refinancing) | Lembaga pemeringkat | CM | 20261220-sore-CM-CU-1 |
+| China (CCTV/Han Wenxiu, 20 Des: fiskal lebih proaktif 2027, apresiasi yuan teratur, utang tersembunyi pemda lunas akhir 2028) | Pemerintah Asia | TF | 20261221-pagi-TF-MU-2 |

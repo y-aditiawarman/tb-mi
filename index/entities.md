@@ -61,7 +61,7 @@
 | bank bjb / TVRI (MoU & PKS kredit pegawai; peluang giro, CMS, VA, mass payment, treasury); MoU ekosistem logistik EV dengan Primajasa & Dubbs Mobility Solution (16 Des) | Kompetitor (BPD) / Institusi | CM, SCF | 20261216-pagi-CM-CI-1, 20261219-sore-SCF-CI-1 |
 | Danantara (mobilisasi dana Rp68,9 T 2026 -> Rp185,4 T kumulatif akhir 2027, proyeksi Danamon) | Investor negara / anchor | SCF, CM | 20261216-pagi-SCF-MU-1, 20261216-pagi-CM-MU-2 |
 | Bank Aladin Syariah / Bank Oke Indonesia (bankir: perebutan DPK makin sengit, NIM tertekan) | Bank KBMI kecil | CM | 20261217-pagi-CM-CI-1 |
-| LPEI / Indonesia Eximbank (siap biayai tekstil, alas kaki, furnitur yang ditolak bank komersial; calon mitra co-financing; PKE Rp34,05 T per Nov; proyeksi ekspor 2027 +4,8% ke US$319,2 M; asuransi kredit ekspor Rp9,72 T per Okt, proyeksi Rp10 T 2026) | Lembaga pembiayaan ekspor | TF | 20261217-sore-TF-CI-1, 20261218-pagi-TF-CI-1, 20261218-pagi-TF-MU-1, 20261219-pagi-TF-CI-1 |
+| LPEI / Indonesia Eximbank (siap biayai tekstil, alas kaki, furnitur yang ditolak bank komersial; calon mitra co-financing; PKE Rp34,05 T per Nov; proyeksi ekspor 2027 +4,8% ke US$319,2 M; asuransi kredit ekspor Rp9,72 T per Okt, proyeksi Rp10 T 2026) | Lembaga pembiayaan ekspor | TF | 20261217-sore-TF-CI-1, 20261218-pagi-TF-CI-1, 20261218-pagi-TF-MU-1, 20261219-pagi-TF-CI-1, 20261224-sore-TF-CI-1 |
 | ECB / BoE / Bangko Sentral Pilipinas (17 Des: ECB deposit 2,75%, BoE tahan 4% voting 5–4, BSP 5,75%) | Bank sentral global/Asia | CM | 20261218-pagi-CM-MU-2 |
 | Askrindo / Bank Papua (kontra bank garansi untuk kontraktor proyek daerah, 17 Des 2026) | Pesaing BG (surety) / BPD | BG | 20261218-sore-BG-CI-1 |
 | Bank Woori Saudara (SDRA; STP kliring USD komersial 99,99%, treasury 99,19% dari JP Morgan) | Kompetitor | CM | 20261219-pagi-CM-CI-1 |
@@ -79,3 +79,6 @@
 | JPMorgan / Kinexys (platform blockchain dibuka untuk bank Jepang, Des 2026; Mitsubishi Corporation pengguna sejak Mar 2026) | Bank asing | CM | 20261224-pagi-CM-PI-1 |
 | Tawrid / NUPCO / PIF (platform SCF Saudi; program pemasok NUPCO ~SAR8 M sejak Des 2024; sandbox SAMA) | Benchmark Asia | SCF | 20261224-pagi-SCF-PI-1 |
 | Waskita Karya (WSKT) (suspensi saham dicabut 23 Des 2026; ekuitas Rp1,03 T, liabilitas Rp72,03 T per Sep 2026; merger dengan WIKA mundur ke 2027) | BUMN Karya / nasabah potensial BG | BG | 20261224-pagi-BG-CU-1 |
+| BI–HKMA (LCT rupiah–CNH dengan Hong Kong, PADG 41/2026 berlaku 17 Des 2026; 17 bank ACCD Indonesia, BTN tidak termasuk) | Regulator | TF, CM | 20261224-sore-TF-MU-1 |
+| PLN (tender PLTA 5.246 MW awal 2027; PLTS 1.965 MWp dan PLTB 1.275 MW disiapkan) | BUMN / pemberi proyek | BG | 20261224-sore-BG-CU-1 |
+| AAUI / Asuransi Asei (klaim asuransi kredit Rp14,83 T s/d Q3 2026, +24,8%; proyeksi premi 2027 3–5% vs 4–6%) | Asosiasi / asuransi | BG | 20261224-sore-BG-MU-1 |

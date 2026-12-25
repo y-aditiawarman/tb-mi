@@ -80,5 +80,12 @@
 | Tawrid / NUPCO / PIF (platform SCF Saudi; program pemasok NUPCO ~SAR8 M sejak Des 2024; sandbox SAMA) | Benchmark Asia | SCF | 20261224-pagi-SCF-PI-1 |
 | Waskita Karya (WSKT) (suspensi saham dicabut 23 Des 2026; ekuitas Rp1,03 T, liabilitas Rp72,03 T per Sep 2026; merger dengan WIKA mundur ke 2027) | BUMN Karya / nasabah potensial BG | BG | 20261224-pagi-BG-CU-1 |
 | BI–HKMA (LCT rupiah–CNH dengan Hong Kong, PADG 41/2026 berlaku 17 Des 2026; 17 bank ACCD Indonesia, BTN tidak termasuk) | Regulator | TF, CM | 20261224-sore-TF-MU-1 |
-| PLN (tender PLTA 5.246 MW awal 2027; PLTS 1.965 MWp dan PLTB 1.275 MW disiapkan) | BUMN / pemberi proyek | BG | 20261224-sore-BG-CU-1 |
+| PLN (tender PLTA 5.246 MW awal 2027; PLTS 1.965 MWp dan PLTB 1.275 MW disiapkan; 11 kontrak diteken 23 Des 2026, termasuk 8 transmisi/gardu induk) | BUMN / pemberi proyek | BG | 20261224-sore-BG-CU-1, 20261225-pagi-BG-CU-1 |
 | AAUI / Asuransi Asei (klaim asuransi kredit Rp14,83 T s/d Q3 2026, +24,8%; proyeksi premi 2027 3–5% vs 4–6%) | Asosiasi / asuransi | BG | 20261224-sore-BG-MU-1 |
+| Semen Indonesia / SIG (SMGR) (12 anak usaha dilebur ke Varia Usaha Beton dan Semen Indonesia Distributor, akta 23 Des 2026) | BUMN / anchor potensial | CM, SCF | 20261225-pagi-CM-CU-1 |
+| xfolio / HSBC (integrasi API informasi rekening, ISO 20022, 23 Des 2026) | Fintech treasury / bank asing | CM | 20261225-pagi-CM-PI-1 |
+| BPDP / Uni Eropa (pungutan ekspor sawit Rp0 dalam kuota 2,04 juta ton mulai 1 Jan 2027) | Regulator | TF | 20261225-pagi-TF-MU-1 |
+| Gapki (proyeksi ekspor sawit 2027 29,73 juta ton vs 33,89 juta ton 2026; dampak B50) | Asosiasi usaha | TF | 20261225-pagi-TF-MU-2 |
+| Pertamina (piutang ke pemerintah Rp253,68 T per 6 Nov 2026; taksiran biaya bunga ~Rp9 T) | BUMN / anchor potensial | SCF | 20261225-pagi-SCF-CU-1 |
+| Shinhan Bank / K-SURE / LIG D&A (jaminan pemasok 204 miliar won dari setoran 14,5 miliar won, Des 2026) | Benchmark Asia | SCF | 20261225-pagi-SCF-PI-1 |
+| Mahkamah Konstitusi / HKI (Putusan 112/PUU-XXIII/2025, 22 Des 2026: fasilitas pengadaan tanah PSN hanya BUMN/BUMD) | Regulator / asosiasi | BG | 20261225-pagi-BG-MU-1 |

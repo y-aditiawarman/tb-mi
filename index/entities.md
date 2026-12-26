@@ -80,7 +80,7 @@
 | Tawrid / NUPCO / PIF (platform SCF Saudi; program pemasok NUPCO ~SAR8 M sejak Des 2024; sandbox SAMA) | Benchmark Asia | SCF | 20261224-pagi-SCF-PI-1 |
 | Waskita Karya (WSKT) (suspensi saham dicabut 23 Des 2026; ekuitas Rp1,03 T, liabilitas Rp72,03 T per Sep 2026; merger dengan WIKA mundur ke 2027; 25 Des: restrukturisasi dimatangkan Danantara, modal untuk Waskita Toll Road) | BUMN Karya / nasabah potensial BG | BG | 20261224-pagi-BG-CU-1, 20261225-sore-BG-CU-1 |
 | BI–HKMA (LCT rupiah–CNH dengan Hong Kong, PADG 41/2026 berlaku 17 Des 2026; 17 bank ACCD Indonesia, BTN tidak termasuk) | Regulator | TF, CM | 20261224-sore-TF-MU-1 |
-| PLN (tender PLTA 5.246 MW awal 2027; PLTS 1.965 MWp dan PLTB 1.275 MW disiapkan; 11 kontrak diteken 23 Des 2026, termasuk 8 transmisi/gardu induk) | BUMN / pemberi proyek | BG | 20261224-sore-BG-CU-1, 20261225-pagi-BG-CU-1 |
+| PLN (tender PLTA 5.246 MW awal 2027; PLTS 1.965 MWp dan PLTB 1.275 MW disiapkan; 11 kontrak diteken 23 Des 2026, termasuk 8 transmisi/gardu induk; total 18 kontrak Des 2026, >2.100 km transmisi) | BUMN / pemberi proyek | BG | 20261224-sore-BG-CU-1, 20261225-pagi-BG-CU-1, 20261226-sore-BG-CU-2 |
 | AAUI / Asuransi Asei (klaim asuransi kredit Rp14,83 T s/d Q3 2026, +24,8%; proyeksi premi 2027 3–5% vs 4–6%) | Asosiasi / asuransi | BG | 20261224-sore-BG-MU-1 |
 | Semen Indonesia / SIG (SMGR) (12 anak usaha dilebur ke Varia Usaha Beton dan Semen Indonesia Distributor, akta 23 Des 2026; SID jadi platform distribusi dan agregator) | BUMN / anchor potensial | CM, SCF | 20261225-pagi-CM-CU-1, 20261225-sore-SCF-CU-1 |
 | xfolio / HSBC (integrasi API informasi rekening, ISO 20022, 23 Des 2026) | Fintech treasury / bank asing | CM | 20261225-pagi-CM-PI-1 |
@@ -92,9 +92,11 @@
 | OCBC Indonesia (OCBC Business/API: BI-FAST PT nonperorangan dibatasi Rp250 juta/hari, 24 Des 2026–5 Jan 2027) | Kompetitor | CM | 20261225-sore-CM-CI-1 |
 | Perbankan Malaysia / PayNet (RHB, Public Bank, Bank Rakyat; layanan digital dibatasi, ancaman siber "Waspada" 24 Des 2026) | Studi kasus keamanan | CM | 20261225-sore-CM-PI-1 |
 | INDEF (proyeksi rupiah Rp18.500–19.300 H1 2027, rata-rata 2027 Rp19.100) | Riset makro | CM | 20261225-sore-CM-MU-2 |
-| Nasional Re (anak usaha Askrindo; kegiatan usaha dibatasi OJK sejak 21 Des 2026; ekuitas minus Rp1,86 T per 30 Apr 2026) | Reasuransi / penjaminan ulang | BG | 20261225-sore-BG-MU-1 |
-| Adhi Karya (ADHI) / Danantara Asset Management (jaminan garansi bank Himbara Rp1 T, deposito 100%, diteken 22 Des 2026; untuk 7 proyek baru; DER 736,56%; MRA Rp3 T dengan Mandiri, BRI, BNI Sep 2026) | BUMN Karya / nasabah potensial BG | BG, CM | 20261226-pagi-BG-CU-1 |
+| Nasional Re (anak usaha Askrindo; kegiatan usaha dibatasi OJK sejak 21 Des 2026; ekuitas minus Rp1,86 T per 30 Apr 2026, minus Rp1,54 T per 30 Nov; premi bruto -40% yoy) | Reasuransi / penjaminan ulang | BG | 20261225-sore-BG-MU-1, 20261226-sore-BG-MU-1 |
+| Adhi Karya (ADHI) / Danantara Asset Management (jaminan garansi bank Himbara Rp1 T, deposito 100%, diteken 22 Des 2026; untuk 7 proyek baru; DER 736,56%; MRA Rp3 T dengan Mandiri, BRI, BNI Sep 2026; syarat margin kotor proyek ≥12%, kas akhir 2027–2029 negatif tanpa dukungan) | BUMN Karya / nasabah potensial BG | BG, CM | 20261226-pagi-BG-CU-1, 20261226-sore-BG-CU-1 |
 | Pos Indonesia (cicilan sukuk ijarah ditunda s.d. 30 Jun 2027; restrukturisasi, pinjaman pemegang saham) | BUMN / nasabah potensial | CM | 20261226-pagi-CM-CU-1 |
 | Bank of India / Indian Bank (kanal korporasi Omni Biz dihentikan sejak 24 Des 2026; Indian Bank sempat tutup 23 Des, sudah pulih) | Studi kasus keamanan | CM | 20261226-pagi-CM-PI-1 |
 | Sumber Tani Agung (STAA) (ekspor 61,11% pendapatan pelanggan 9M 2026) | Korporasi / nasabah potensial | TF | 20261226-pagi-TF-CU-1 |
 | KEK Galang Batang / PT GBKEK Industri Park (perluasan disetujui 23 Des 2026, rencana investasi Rp166,93 T dalam 8 tahun, menunggu PP) | Kawasan industri | BG, TF | 20261226-pagi-BG-MU-1 |
+| Pertamina Trans Kontinental (PTK) (aplikasi pelabuhan Transkoport, terhubung Inaportnet, 26 Des 2026) | BUMN / anchor potensial | SCF, CM | 20261226-sore-SCF-PI-1 |
+| Astra International (ASII) (wholesales mobil Nov 2026 38.400 unit, pangsa 45%) | Korporasi / anchor potensial | SCF | 20261226-sore-SCF-MU-1 |
